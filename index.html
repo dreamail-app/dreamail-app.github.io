@@ -1,92 +1,192 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DreaMail — a native Gmail client for macOS</title>
   <meta name="description" content="DreaMail is a native, local-first Gmail client for macOS: fast, keyboard-driven, private. Gmail, Google Chat, Calendar and Contacts in one Mac app.">
+  <meta property="og:title" content="DreaMail — Gmail, as a real Mac app">
+  <meta property="og:description" content="A native, local-first Gmail client for macOS. No server, no telemetry.">
+  <meta property="og:image" content="https://dreamail-app.github.io/assets/inbox.png">
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.remove('no-js')</script>
 </head>
 <body>
-  <div class="wrap">
-    <header class="top">
+  <header class="nav" id="nav">
+    <div class="wrap">
       <a class="brand" href="./"><img src="assets/icon.png" alt="">DreaMail</a>
-      <nav>
-        <a href="#features">Features</a>
+      <nav class="links">
+        <a href="#mail">Features</a>
         <a href="#privacy">Privacy</a>
-        <a href="https://github.com/bateman/dreamail">Source</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/bateman/dreamail">GitHub</a>
+        <a class="btn primary" href="#get">Get DreaMail</a>
       </nav>
-    </header>
-
-    <div class="hero">
-      <img class="icon" src="assets/icon-512.png" alt="DreaMail icon">
-      <h1>Gmail, as a real Mac app.</h1>
-      <p>DreaMail is a native, local-first Gmail client for macOS. Fast, keyboard-driven and private: your mail stays on your Mac, and talks only to Google.</p>
-      <div class="btns">
-        <a class="btn primary" href="https://github.com/bateman/dreamail#try-dreamail">Get DreaMail</a>
-        <a class="btn" href="https://github.com/bateman/dreamail">View on GitHub</a>
-      </div>
-      <div class="shot">
-        <img src="assets/inbox.png" alt="The DreaMail inbox, showing the demo mailbox" width="2560" height="1600">
-        <div class="caption">The inbox, with the built-in demo mailbox (fictional mail).</div>
-      </div>
     </div>
-  </div>
+  </header>
 
-  <section id="features">
-    <div class="wrap">
-      <h2>Everything you use Gmail for</h2>
-      <div class="grid">
-        <div class="card"><h3>Gmail, the way Gmail works</h3><p>Labels and their colours, categories, threads, snooze, undo send, scheduled send and emoji reactions, all through the Gmail API.</p></div>
-        <div class="card"><h3>Several accounts</h3><p>Connect more than one Google account and read them together, or one at a time.</p></div>
-        <div class="card"><h3>Keyboard first</h3><p>Gmail's shortcuts, a command palette and quick actions, without taking your hands off the keys.</p></div>
-        <div class="card"><h3>Google Chat and Calendar</h3><p>Chat conversations, and a Calendar side panel for your events and invitations, next to your mail.</p></div>
-        <div class="card"><h3>Google Contacts</h3><p>Your contacts and their photos in address suggestions and in a Contacts panel.</p></div>
-        <div class="card"><h3>OpenPGP</h3><p>Read, sign and encrypt messages with OpenPGP, built on a library written in Rust.</p></div>
-        <div class="card"><h3>Fast and offline</h3><p>Mail is cached locally with full-text search, so the app is quick and cached mail works offline.</p></div>
-        <div class="card"><h3>Optional AI</h3><p>Writing help and summaries, off by default. Use a local model, or a provider you choose with your own key.</p></div>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="icon reveal" src="assets/icon-512.png" alt="DreaMail icon" width="512" height="512">
+        <p class="eyebrow reveal d1">Free and open source · for macOS</p>
+        <h1 class="reveal d1">Gmail, as a real&nbsp;Mac&nbsp;app.</h1>
+        <p class="lead reveal d2">DreaMail is a native, local-first Gmail client. Fast, keyboard-driven and private: your mail stays on your Mac and talks only to Google.</p>
+        <div class="btns reveal d3">
+          <a class="btn primary" href="#get">Get DreaMail</a>
+          <a class="btn" href="https://github.com/bateman/dreamail">View the source</a>
+        </div>
+        <p class="note reveal d3">macOS 27 or later · try it first on a demo mailbox</p>
+        <div class="hero-shot reveal zoom">
+          <div class="frame"><img src="assets/inbox.png" alt="The DreaMail inbox with the demo mailbox" width="2560" height="1600"></div>
+        </div>
+        <div class="strip reveal">
+          <span>Built on the Gmail API</span>
+          <span>No DreaMail server</span>
+          <span>No telemetry</span>
+          <span>Encrypted on your Mac</span>
+        </div>
+        <div class="powered reveal">
+          <div class="g">✉️</div>
+          <h3>Powered by the Gmail API</h3>
+          <p>DreaMail is not a generic IMAP client. It speaks Gmail's own API, so labels, categories, threads, filters and search work exactly as they do in Gmail.</p>
+        </div>
       </div>
-      <div class="two" style="margin-top:28px">
-        <div class="shot"><img src="assets/reading-pane.png" alt="Reading a conversation in DreaMail, dark mode" width="900" height="612"></div>
-        <div class="shot"><img src="assets/compose.png" alt="Writing a reply in DreaMail, dark mode" width="900" height="612"></div>
+    </section>
+
+    <section class="chapter" id="mail">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>Your Gmail, the way it works on the web.</h2>
+          <p>Labels, categories, threads and shortcuts behave like Gmail, inside a window that behaves like the Mac.</p>
+        </div>
+
+        <div class="row">
+          <div class="text reveal">
+            <span class="num">01</span>
+            <h3>Read without losing your place</h3>
+            <p>A reading pane next to the list, or the whole window for one conversation. Light and dark, as your Mac is.</p>
+            <ul><li>Several accounts, together or one at a time</li><li>Gmail's keyboard shortcuts and a command palette</li><li>Full-text search, also offline</li></ul>
+          </div>
+          <div class="reveal zoom d1"><div class="frame"><img src="assets/reading-pane.png" alt="Reading a conversation in DreaMail, dark mode" width="900" height="612" loading="lazy"></div></div>
+        </div>
+
+        <div class="row flip">
+          <div class="text reveal">
+            <span class="num">02</span>
+            <h3>Write, schedule, take it back</h3>
+            <p>The composer opens over your inbox, so you never lose context.</p>
+            <ul><li>Undo send and scheduled send</li><li>Snippets with variables, signatures, attachments</li><li>Drafts that stay in sync with Gmail</li></ul>
+          </div>
+          <div class="reveal zoom d1"><div class="frame"><img src="assets/compose.png" alt="Writing a reply in DreaMail, dark mode" width="900" height="612" loading="lazy"></div></div>
+        </div>
+
       </div>
-      <div class="caption">Reading and writing, in dark mode. All screenshots use the demo mailbox.</div>
-    </div>
-  </section>
+    </section>
 
-  <section id="privacy">
-    <div class="wrap">
-      <h2>Private by construction</h2>
-      <div class="grid">
-        <div class="card"><h3>No DreaMail server</h3><p>DreaMail has no server and collects no telemetry. Your Mac talks directly to Google's APIs.</p></div>
-        <div class="card"><h3>Encrypted on disk</h3><p>The local copy of your mail is encrypted, with the key kept in the macOS Keychain. What you delete is wiped, not just hidden.</p></div>
-        <div class="card"><h3>Your own Google sign-in</h3><p>Sign-in uses Google OAuth; DreaMail never sees your password. Tokens stay in the Keychain on this Mac.</p></div>
-        <div class="card"><h3>Safe HTML mail</h3><p>Messages are shown with scripts disabled and a strict content policy; attachments keep macOS's safety checks.</p></div>
+    <section class="chapter alt" id="more">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>More than mail.</h2>
+          <p>The rest of your Google day, in the same app.</p>
+        </div>
+        <div class="bento">
+          <div class="tile t-violet w4 reveal"><h3>Filters you can see</h3><p>Categories, labels, unread, archived: combine them in one row and save the result as a view.</p><div class="pic"><img src="assets/crop-filters.png" alt="Filter chips above the DreaMail message list" width="2000" height="340" loading="lazy"></div></div>
+          <div class="tile t-amber w2 reveal d1"><h3>Reactions</h3><p>Six quick ones, and a "+" for any other emoji.</p><div class="pic"><img src="assets/crop-reactions.png" alt="The quick reactions picker" width="334" height="140" loading="lazy"></div></div>
+          <div class="tile t-blue w2 reveal"><h3>Every emoji</h3><p>A full picker with categories and search, built into the app.</p><div class="pic"><img src="assets/crop-emoji.png" alt="The emoji picker with search" width="364" height="355" loading="lazy"></div></div>
+          <div class="tile t-green w4 reveal d1"><h3>Narrow? Still readable</h3><p>In a narrow column each conversation wraps onto three lines: sender and time, subject, preview.</p><div class="pic"><img src="assets/crop-rows.png" alt="Three-line rows in a narrow message list" width="560" height="270" loading="lazy"></div></div>
+          <div class="tile t-rose w3 pad reveal"><h3>Google Chat, Calendar, Contacts</h3><p style="margin:0">Chat conversations with reactions, files and link previews; a Calendar side panel with invitations you answer from the message; your contacts and their photos.</p></div>
+          <div class="tile t-violet w3 pad reveal d1"><h3>OpenPGP, built in</h3><p style="margin:0">Read, sign and encrypt messages with OpenPGP, on a library written in Rust. Encrypted drafts never leave your Mac.</p></div>
+        </div>
+        <div class="mini">
+          <div class="reveal"><b><span>⏰</span>Snooze and reminders</b><p>Bring a conversation back when you need it.</p></div>
+          <div class="reveal d1"><b><span>⌨️</span>Keyboard first</b><p>Gmail's shortcuts and a command palette.</p></div>
+          <div class="reveal d2"><b><span>📤</span>Undo and schedule</b><p>Take a message back, or send it later.</p></div>
+          <div class="reveal"><b><span>👥</span>Several accounts</b><p>Together in one inbox, or one at a time.</p></div>
+          <div class="reveal d1"><b><span>🔎</span>Search offline</b><p>Full-text search over the mail on your Mac.</p></div>
+          <div class="reveal d2"><b><span>✨</span>Optional AI</b><p>Off by default; local, or a provider you choose.</p></div>
+        </div>
       </div>
-      <p style="margin-top:20px">How DreaMail uses Google data is described in the <a href="privacy.html">privacy policy</a>.</p>
-    </div>
-  </section>
+    </section>
 
-  <section id="get">
-    <div class="wrap">
-      <h2>Get DreaMail</h2>
-      <p>DreaMail is open source and in early development (version 0.x). It needs macOS 27 or later.</p>
-      <ol class="steps">
-        <li>Clone <a href="https://github.com/bateman/dreamail">the repository</a> and install <code>xcodegen</code>.</li>
-        <li>Run <code>make demo</code> to try the app on a fictional mailbox, without connecting any account.</li>
-        <li>To use your own mail, follow the one-time Google setup in the <a href="https://github.com/bateman/dreamail#one-time-google-setup-5-minutes">README</a>.</li>
-      </ol>
-    </div>
-  </section>
+    <section class="chapter" id="privacy">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>Private by construction.</h2>
+          <p>There is nothing in between: your Mac talks to Google, and that's it.</p>
+        </div>
+        <div class="diagram reveal">
+          <div class="node"><b>Your Mac</b><small>DreaMail + encrypted copy</small></div>
+          <div class="arrow">⇄</div>
+          <div class="node"><b>Google</b><small>Gmail, Chat, Calendar, Contacts</small></div>
+        </div>
+        <p class="reveal" style="text-align:center;margin:-24px 0 48px"><span class="nope">DreaMail server</span> &nbsp; <span class="nope">analytics</span> &nbsp; <span class="nope">trackers</span></p>
+        <div class="grid">
+          <div class="card reveal"><div class="ic">🔐</div><h4>Encrypted on disk</h4><p>The local copy is encrypted, with its key in the macOS Keychain. What you delete is wiped, not just hidden.</p></div>
+          <div class="card reveal d1"><div class="ic">🔑</div><h4>Your own Google sign-in</h4><p>OAuth with PKCE. DreaMail never sees your password; tokens stay in this Mac's Keychain.</p></div>
+          <div class="card reveal d2"><div class="ic">🛡️</div><h4>Safe HTML mail</h4><p>Scripts off, a strict content policy, attachments under macOS's safety checks.</p></div>
+        </div>
+        <p class="reveal" style="text-align:center;margin-top:28px">Read the <a href="privacy.html">privacy policy</a>.</p>
+      </div>
+    </section>
 
-  <div class="wrap">
-    <footer>
-      DreaMail is open source under the MIT licence, a fork of <a href="https://github.com/ronboger/mishmail">MishMail</a>.
-      Gmail, Google Chat, Google Calendar and Google Contacts are trademarks of Google LLC; DreaMail is not affiliated with Google.
-      · <a href="privacy.html">Privacy policy</a>
-      · <a href="https://github.com/bateman/dreamail/issues">Support</a>
-    </footer>
-  </div>
+    <section class="chapter alt" id="get">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <h2>Get DreaMail.</h2>
+          <p>Open source, in early development (version 0.x), for macOS 27 or later.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h4>Get the source</h4><p>Clone <a href="https://github.com/bateman/dreamail">the repository</a> and install <code>xcodegen</code>.</p></div>
+          <div class="step reveal d1"><h4>Try the demo</h4><p>Run <code>make demo</code>: a fictional mailbox, no account needed.</p></div>
+          <div class="step reveal d2"><h4>Connect Gmail</h4><p>Follow the <a href="https://github.com/bateman/dreamail#one-time-google-setup-5-minutes">one-time Google setup</a>, about five minutes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="faq">
+      <div class="wrap">
+        <div class="chapter-head reveal"><h2>Questions.</h2></div>
+        <div class="faq reveal">
+          <details><summary>Does DreaMail read my mail?</summary><p>No. There is no DreaMail server: the app on your Mac talks directly to Google. Nothing is sent to the project or its developers.</p></details>
+          <details><summary>Does it work with accounts other than Gmail?</summary><p>No. DreaMail is built for Gmail and Google Workspace accounts, through the Gmail API, so labels, categories and threads work as in Gmail.</p></details>
+          <details><summary>Is it free?</summary><p>Yes. DreaMail is open source under the MIT licence.</p></details>
+          <details><summary>Why does Google say the app is not verified?</summary><p>Today each user connects DreaMail with their own free Google OAuth client, which Google does not verify. It is expected during setup: choose Advanced, then Continue.</p></details>
+          <details><summary>Does the AI send my mail somewhere?</summary><p>Only if you turn it on and choose a hosted provider. By default it is off, or it can use a model running on your Mac. Automatic sorting never uses a cloud provider.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap reveal">
+        <h2>Gmail, at home on your Mac.</h2>
+        <p>Try it on the demo mailbox in a minute.</p>
+        <div class="btns"><a class="btn primary" href="#get">Get DreaMail</a><a class="btn" href="https://github.com/bateman/dreamail">GitHub</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap cols">
+      <div>DreaMail · open source under the MIT licence · a fork of <a href="https://github.com/ronboger/mishmail">MishMail</a><br>
+      Gmail, Google Chat, Google Calendar and Google Contacts are trademarks of Google LLC. DreaMail is not affiliated with Google.</div>
+      <div><a href="privacy.html">Privacy policy</a><a href="https://github.com/bateman/dreamail/issues">Support</a><a href="https://github.com/bateman/dreamail">Source</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var nav = document.getElementById('nav');
+      var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
 </body>
 </html>
