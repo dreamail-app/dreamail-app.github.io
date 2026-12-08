@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — DreaMail</title>
+  <meta name="description" content="How DreaMail, a native Gmail client for macOS, accesses, uses, stores and shares Google user data.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./"><img src="assets/icon.png" alt="">DreaMail</a>
+      <nav><a href="./">Home</a><a href="https://github.com/bateman/dreamail">Source</a></nav>
+    </header>
+
+    <main class="doc">
+      <h1>Privacy policy</h1>
+      <p class="updated">Last updated: 8 December 2026</p>
+
+      <p>DreaMail is a mail client that runs on your Mac. This policy explains which Google user data DreaMail accesses, how it uses, stores and shares that data, and how you can delete it.</p>
+
+      <h2>Who we are</h2>
+      <p>DreaMail is an open-source project. Its source code is public at <a href="https://github.com/bateman/dreamail">github.com/bateman/dreamail</a>. The project operates no server: there is no DreaMail account, no DreaMail cloud and no analytics.</p>
+
+      <h2>Google data DreaMail accesses</h2>
+      <p>Only after you sign in with Google and give consent, and only for the features you turn on:</p>
+      <ul>
+        <li><strong>Gmail</strong>: messages, threads, drafts, labels and mail settings, to show, search, send and organise your mail.</li>
+        <li><strong>Google Chat</strong> (optional): your conversations, messages, reactions and read state, to show and send Chat messages.</li>
+        <li><strong>Google Calendar</strong> (optional): your calendars and events, to show your schedule and answer invitations.</li>
+        <li><strong>Google Contacts</strong> (optional): your contacts and "Other contacts", for address suggestions and the Contacts panel.</li>
+        <li><strong>Basic profile</strong>: your email address and name, to identify the connected account.</li>
+      </ul>
+
+      <h2>How DreaMail uses this data</h2>
+      <ul>
+        <li>Only to provide the features you see in the app. Data is never used for advertising, sold, or used to build profiles.</li>
+        <li>DreaMail does not send your data to the project, to its developers, or to any third party, except in the cases listed under "Sharing" below, which you control.</li>
+        <li>No person reads your data. Your data is not used to train any AI model by DreaMail.</li>
+      </ul>
+
+      <h2>How DreaMail stores this data</h2>
+      <ul>
+        <li>A copy of your data is kept <strong>only on your Mac</strong>, in a local database encrypted with SQLCipher. The encryption key is stored in the macOS Keychain.</li>
+        <li>Google sign-in tokens are stored in the macOS Keychain on this device only. They are not synced to iCloud and are excluded from backups. DreaMail never sees your Google password.</li>
+        <li>When you delete a message, a draft or an account in DreaMail, the corresponding local data is deleted and overwritten, not just hidden.</li>
+      </ul>
+
+      <h2>Sharing</h2>
+      <ul>
+        <li><strong>Google</strong>: DreaMail talks directly to Google's APIs from your Mac, over HTTPS, to read and change your data on your behalf.</li>
+        <li><strong>AI providers (optional, off by default)</strong>: if you turn on AI features, the text needed for the task (for example the message you ask to summarise) is sent to the AI provider you choose, using your own key, or processed by a model running locally on your Mac. Silent automatic sorting never uses a cloud provider. Each provider's own privacy policy applies to what you send it.</li>
+        <li><strong>Remote images</strong>: when a message with remote images is opened, the sender's servers can see that it was opened, as in any mail client. You can change this in Settings → Appearance.</li>
+        <li>No other sharing takes place.</li>
+      </ul>
+
+      <h2>Google API Services User Data Policy</h2>
+      <p>DreaMail's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Your choices and deletion</h2>
+      <ul>
+        <li>Remove an account in DreaMail (Settings → Accounts) to delete all of its local data and its tokens from your Mac.</li>
+        <li>Revoke DreaMail's access at any time from your Google Account: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+        <li>Uninstalling DreaMail and removing its data removes everything DreaMail stored on your Mac. Data on Google's servers is managed by Google.</li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>DreaMail is not directed at children under 13.</p>
+
+      <h2>Changes</h2>
+      <p>Changes to this policy are published on this page, with a new date at the top. The history is public in the website's repository.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy: open an issue at <a href="https://github.com/bateman/dreamail/issues">github.com/bateman/dreamail/issues</a>.</p>
+    </main>
+
+    <footer>
+      <a href="./">DreaMail</a> · open source under the MIT licence · not affiliated with Google.
+    </footer>
+  </div>
+</body>
+</html>
