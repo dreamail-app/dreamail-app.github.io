@@ -189,7 +189,7 @@ footer a { color: var(--muted); margin-right: 16px; }
 .mini div b span { margin-right: 8px; }
 .mini div p { margin: 0; color: var(--muted); font-size: 15px; }
 /* 3 + 2, like the tile rows above: no lone item on its own row */
-@media (min-width: 861px) { .mini { grid-template-columns: repeat(6, 1fr); } .mini > div { grid-column: span 2; } .mini > div:nth-last-child(-n+2) { grid-column: span 3; } }
+@media (min-width: 641px) { .mini { grid-template-columns: repeat(6, 1fr); } .mini > div { grid-column: span 2; } .mini > div:nth-last-child(-n+2) { grid-column: span 3; } }
 
 /* AI chapter */
 .chapter.ai { background: radial-gradient(1200px 500px at 50% 0%, color-mix(in srgb, var(--accent-2) 16%, transparent), transparent 70%); }
