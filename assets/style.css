@@ -211,3 +211,17 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-wid
 .mini div b span svg.i { width: 19px; height: 19px; }
 .arrow svg.i { width: 34px; height: 34px; stroke-width: 1.6; }
 @media (max-width: 640px) { .diagram { flex-direction: column; gap: 10px; } .diagram .arrow svg.i { transform: rotate(90deg); } }
+
+/* Light / dark comparison slider on the hero */
+.compare { position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: ew-resize; }
+.compare img { display: block; width: 100%; height: auto; pointer-events: none; }
+.compare .c-dark { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--pos)); }
+.c-handle { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.15); outline: none; }
+.c-handle span { position: absolute; top: 50%; left: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%;
+  background: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.c-handle span::before, .c-handle span::after { content: ""; position: absolute; top: 50%; width: 0; height: 0; margin-top: -6px; border: 6px solid transparent; }
+.c-handle span::before { left: 6px; border-right-color: #6a3fc1; }
+.c-handle span::after { right: 6px; border-left-color: #6a3fc1; }
+.c-handle:focus-visible span { box-shadow: 0 0 0 3px var(--accent); }
+.c-tag { position: absolute; bottom: 12px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: rgba(0,0,0,.55); color: #fff; pointer-events: none; }
+.c-tag-l { left: 12px; } .c-tag-d { right: 12px; }

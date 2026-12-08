@@ -9,7 +9,7 @@
   <meta property="og:description" content="A native, local-first Gmail client for macOS. No server, no telemetry.">
   <meta property="og:image" content="https://dreamail-app.github.io/assets/hero-083.png">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=13">
+  <link rel="stylesheet" href="assets/style.css?v=14">
   <script>document.documentElement.classList.remove('no-js')</script>
 </head>
 <body>
@@ -40,7 +40,12 @@
         </div>
         <p class="note reveal d3">macOS 27 or later · try it first on a demo mailbox</p>
         <div class="hero-shot reveal zoom">
-          <div class="frame"><img src="assets/hero-083.png" alt="DreaMail with the sidebar, the message list and the Google Chat panel open, demo mailbox" width="1024" height="640"></div>
+          <div class="frame compare" id="compare" style="--pos:50%">
+            <img class="c-light" src="assets/hero-light.png" alt="DreaMail in light appearance, demo mailbox" width="1440" height="900">
+            <img class="c-dark" src="assets/hero-dark.png" alt="DreaMail in dark appearance, demo mailbox" width="1440" height="900">
+            <div class="c-handle" role="slider" tabindex="0" aria-label="Drag to compare light and dark appearance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span></span></div>
+            <span class="c-tag c-tag-l">Light</span><span class="c-tag c-tag-d">Dark</span>
+          </div>
         </div>
         <div class="strip reveal">
           <span>Built on the Gmail API</span>
@@ -217,6 +222,32 @@
 
   <script>
     (function () {
+      var cmp = document.getElementById('compare');
+      if (cmp) {
+        var handle = cmp.querySelector('.c-handle');
+        var set = function (pct) {
+          pct = Math.max(0, Math.min(100, pct));
+          cmp.style.setProperty('--pos', pct + '%');
+          handle.setAttribute('aria-valuenow', Math.round(pct));
+        };
+        var fromEvent = function (e) {
+          var r = cmp.getBoundingClientRect();
+          var x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
+          set(x / r.width * 100);
+        };
+        var dragging = false;
+        cmp.addEventListener('pointerdown', function (e) { dragging = true; cmp.setPointerCapture(e.pointerId); fromEvent(e); });
+        cmp.addEventListener('pointermove', function (e) { if (dragging) fromEvent(e); });
+        cmp.addEventListener('pointerup', function () { dragging = false; });
+        cmp.addEventListener('pointercancel', function () { dragging = false; });
+        handle.addEventListener('keydown', function (e) {
+          var v = parseFloat(handle.getAttribute('aria-valuenow'));
+          if (e.key === 'ArrowLeft') { set(v - 5); e.preventDefault(); }
+          if (e.key === 'ArrowRight') { set(v + 5); e.preventDefault(); }
+          if (e.key === 'Home') { set(0); e.preventDefault(); }
+          if (e.key === 'End') { set(100); e.preventDefault(); }
+        });
+      }
       var nav = document.getElementById('nav');
       var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
       window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
