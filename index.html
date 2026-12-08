@@ -9,7 +9,7 @@
   <meta property="og:description" content="A native, local-first Gmail client for macOS. No server, no telemetry.">
   <meta property="og:image" content="https://dreamail-app.github.io/assets/hero-light.png">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=15">
+  <link rel="stylesheet" href="assets/style.css?v=16">
   <script>document.documentElement.classList.remove('no-js')</script>
 </head>
 <body>
@@ -21,7 +21,7 @@
         <a href="#ai">AI</a>
         <a href="#openpgp">OpenPGP</a>
         <a href="#privacy">Privacy</a>
-                <a href="https://github.com/bateman/dreamail">GitHub</a>
+        <a href="https://github.com/bateman/dreamail">GitHub</a>
         <a class="btn primary" href="#get">Get DreaMail</a>
       </nav>
     </div>
@@ -72,7 +72,7 @@
 
         <div class="row">
           <div class="text reveal">
-            <span class="num">01</span>
+            
             <h3>Read without losing your place</h3>
             <p>A reading pane next to the list, or the whole window for one conversation. Light and dark, as your Mac is.</p>
             <ul><li>Several accounts, together or one at a time</li><li>Gmail's keyboard shortcuts and a command palette</li><li>Full-text search, also offline</li></ul>
@@ -82,7 +82,7 @@
 
         <div class="row flip">
           <div class="text reveal">
-            <span class="num">02</span>
+            
             <h3>Write, schedule, take it back</h3>
             <p>The composer opens over your inbox, so you never lose context.</p>
             <ul><li>Undo send and scheduled send</li><li>Snippets with variables, signatures, attachments</li><li>Drafts that stay in sync with Gmail</li></ul>
@@ -105,11 +105,11 @@
           <div class="pgroup"><span class="plabel">Cloud, with your key</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Gemini</span><span class="chip">Grok</span><span class="chip">OpenRouter</span><span class="chip">Custom endpoint</span></div>
         </div>
         <div class="bento">
-          <div class="tile t-violet w3 reveal"><span class="num">01</span><h3>Help me write</h3><p>Describe the message and get a draft. Then refine it: Polish, Formalize, Friendly, Shorten, Elaborate, or your own instruction, with Undo between versions. It follows the conversation's language and tone, from "Caro" to "Dear".</p><div class="pic"><img src="assets/crop-hmw.png" alt="Help me write in the DreaMail composer" width="624" height="570" loading="lazy"></div></div>
-          <div class="tile t-blue w3 reveal d1"><span class="num">02</span><h3>Suggestions as you type</h3><p>Grey text after the cursor, as in Gmail's Smart Compose: press Tab to accept it. Off until you turn it on.</p><div class="pic"><img src="assets/crop-suggest.png" alt="A writing suggestion in grey after the cursor" width="624" height="570" loading="lazy"></div></div>
-          <div class="tile t-amber w2 pad reveal"><span class="num">03</span><h3>Summaries</h3><p style="margin:0">Long threads, summed up in a few lines.</p></div>
-          <div class="tile t-green w2 pad reveal d1"><span class="num">04</span><h3>Ask AI</h3><p style="margin:0">Ask questions about your mail and get answers with the conversations they come from.</p></div>
-          <div class="tile t-rose w2 pad reveal d2"><span class="num">05</span><h3>Triage</h3><p style="margin:0">Sorting suggestions for your inbox. Automatic sorting only ever uses a model on your Mac.</p></div>
+          <div class="tile t-violet w3 reveal"><h3>Help me write</h3><p>Describe the message and get a draft. Then refine it: Polish, Formalize, Friendly, Shorten, Elaborate, or your own instruction, with Undo between versions. It follows the conversation's language and tone, from "Caro" to "Dear".</p><div class="pic"><img src="assets/crop-hmw.png" alt="Help me write in the DreaMail composer" width="624" height="570" loading="lazy"></div></div>
+          <div class="tile t-blue w3 reveal d1"><h3>Suggestions as you type</h3><p>Grey text after the cursor, as in Gmail's Smart Compose: press Tab to accept it. Off until you turn it on.</p><div class="pic"><img src="assets/crop-suggest.png" alt="A writing suggestion in grey after the cursor" width="624" height="570" loading="lazy"></div></div>
+          <div class="tile t-amber w2 pad reveal"><h3>Summaries</h3><p style="margin:0">Long threads, summed up in a few lines.</p></div>
+          <div class="tile t-green w2 pad reveal d1"><h3>Ask AI</h3><p style="margin:0">Ask questions about your mail and get answers with the conversations they come from.</p></div>
+          <div class="tile t-rose w2 pad reveal d2"><h3>Triage</h3><p style="margin:0">Sorting suggestions for your inbox. Automatic sorting only ever uses a model on your Mac.</p></div>
           <div class="tile w6 pad reveal"><h3>Your mail, your rules</h3><p style="margin:0">AI is off until you turn it on. With Ollama nothing leaves your Mac, even in airplane mode. With a hosted provider, only the text needed for the task goes to it, with your key, stored in the Keychain. Google Chat, Calendar and Contacts data never reaches the AI. A built-in MCP server lets AI apps such as Claude work with your mail; it never sees decrypted OpenPGP mail.</p></div>
         </div>
       </div>
@@ -166,7 +166,7 @@
           <div class="arrow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5h15M15.5 5 19 8.5 15.5 12"/><path d="M20 15.5H5M8.5 12 5 15.5 8.5 19"/></svg></div>
           <div class="node"><b>Google</b><small>Gmail, Chat, Calendar, Contacts</small></div>
         </div>
-        <p class="reveal" style="text-align:center;margin:-24px 0 48px"><span class="nope">DreaMail server</span> &nbsp; <span class="nope">analytics</span> &nbsp; <span class="nope">trackers</span></p>
+        <p class="reveal" style="text-align:center;margin:-24px 0 48px"><span class="nope"><span class="sr">No </span>DreaMail server</span> &nbsp; <span class="nope"><span class="sr">no </span>analytics</span> &nbsp; <span class="nope"><span class="sr">no </span>trackers</span></p>
         <div class="grid">
           <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></div><h4>Encrypted on disk</h4><p>The local copy is encrypted, with its key in the macOS Keychain. What you delete is wiped, not just hidden.</p></div>
           <div class="card reveal d1"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></div><h4>Your own Google sign-in</h4><p>OAuth with PKCE. DreaMail never sees your password; tokens stay in this Mac's Keychain.</p></div>
@@ -180,7 +180,7 @@
       <div class="wrap">
         <div class="chapter-head reveal">
           <h2>Get DreaMail.</h2>
-          <p>Open source, for macOS 27 or later.</p>
+          <p>Open source. You build it yourself with Xcode 27, on macOS 27 or later.</p>
         </div>
         <div class="steps">
           <div class="step reveal"><h4>Get the source</h4><p>Clone <a href="https://github.com/bateman/dreamail">the repository</a> and install <code>xcodegen</code>.</p></div>
@@ -206,7 +206,7 @@
     <section class="final">
       <div class="wrap reveal">
         <h2>Gmail, at home on your Mac.</h2>
-        <p>Try it on the demo mailbox in a minute.</p>
+        <p>Build it and try it on the demo mailbox, no Google account needed.</p>
         <div class="btns"><a class="btn primary" href="#get">Get DreaMail</a><a class="btn" href="https://github.com/bateman/dreamail">GitHub</a></div>
       </div>
     </section>

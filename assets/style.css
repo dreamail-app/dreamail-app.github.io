@@ -48,7 +48,7 @@ img { max-width: 100%; height: auto; display: block; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; }
 .brand img { width: 30px; height: 30px; border-radius: 7px; }
 .links { display: flex; align-items: center; gap: 22px; }
-.links a { color: var(--muted); text-decoration: none; font-size: 15px; }
+.links a { color: var(--muted); text-decoration: none; font-size: 15px; padding: 8px 0; }
 .links a:hover { color: var(--text); }
 .links .btn { padding: 7px 14px; font-size: 14px; color: var(--accent-ink); }
 @media (max-width: 640px) { .links a:not(.btn) { display: none; } }
@@ -57,10 +57,13 @@ img { max-width: 100%; height: auto; display: block; }
   display: inline-flex; align-items: center; gap: 8px;
   padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 16px;
   text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--surface);
-  transition: transform .15s ease, box-shadow .15s ease;
+  transition: background-color .15s ease;
 }
-.btn:hover { transform: translateY(-1px); }
-.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 35%, transparent); }
+.btn:hover { background: var(--bg-alt); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.primary:hover { background: color-mix(in srgb, var(--accent) 86%, var(--text)); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* Hero */
 .hero { text-align: center; padding: 72px 0 24px; position: relative; overflow: hidden; }
@@ -69,7 +72,7 @@ img { max-width: 100%; height: auto; display: block; }
   background: radial-gradient(closest-side, color-mix(in srgb, var(--accent-2) 30%, transparent), transparent 70%);
 }
 .hero .icon { width: 104px; height: 104px; margin: 0 auto; border-radius: 24px; }
-.eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; margin: 22px 0 6px; }
+.eyebrow { color: var(--accent); font-weight: 600; font-size: 16px; margin: 22px 0 6px; }
 .hero h1 { font-size: clamp(38px, 7vw, 66px); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 16px; }
 .hero p.lead { font-size: clamp(18px, 2.4vw, 22px); color: var(--muted); max-width: 700px; margin: 0 auto 28px; }
 .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
@@ -162,8 +165,6 @@ footer a { color: var(--muted); margin-right: 16px; }
 .doc .updated { color: var(--muted); font-size: 15px; }
 .doc li { margin: 4px 0; }
 
-/* Numbered eyebrow on feature rows */
-.num { display: inline-block; color: var(--accent); font: 600 14px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .08em; margin-bottom: 10px; }
 
 /* "Powered by" card */
 .powered { max-width: 820px; margin: 72px auto 0; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 34px 28px; }
@@ -199,9 +200,8 @@ footer a { color: var(--muted); margin-right: 16px; }
 .chapter.ai { background: radial-gradient(1200px 500px at 50% 0%, color-mix(in srgb, var(--accent-2) 16%, transparent), transparent 70%); }
 .providers { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 28px; margin: -24px auto 40px; max-width: 920px; }
 .pgroup { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; }
-.plabel { color: var(--muted); font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; margin-right: 4px; }
+.plabel { color: var(--muted); font-size: 15px; font-weight: 600; margin-right: 4px; }
 .chip { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: 14.5px; font-weight: 500; }
-.tile .num { margin-bottom: 8px; }
 @media (max-width: 640px) { .plabel { flex-basis: 100%; text-align: center; margin: 0 0 2px; } .providers { gap: 18px; } }
 
 /* Line icons (our own) */
