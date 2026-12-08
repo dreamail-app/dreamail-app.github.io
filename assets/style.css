@@ -203,3 +203,11 @@ footer a { color: var(--muted); margin-right: 16px; }
 .chip { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: 14.5px; font-weight: 500; }
 .tile .num { margin-bottom: 8px; }
 @media (max-width: 640px) { .plabel { flex-basis: 100%; text-align: center; margin: 0 0 2px; } .providers { gap: 18px; } }
+
+/* Line icons (our own) */
+svg.i { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block; }
+.mini div b { display: flex; align-items: center; gap: 10px; }
+.mini div b span { margin: 0; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: color-mix(in srgb, var(--accent) 13%, transparent); }
+.mini div b span svg.i { width: 19px; height: 19px; }
+.arrow svg.i { width: 34px; height: 34px; stroke-width: 1.6; }
+@media (max-width: 640px) { .diagram { flex-direction: column; gap: 10px; } .diagram .arrow svg.i { transform: rotate(90deg); } }
