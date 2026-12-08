@@ -167,7 +167,7 @@ footer a { color: var(--muted); margin-right: 16px; }
 
 /* "Powered by" card */
 .powered { max-width: 820px; margin: 72px auto 0; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 34px 28px; }
-.powered .g { font-size: 34px; line-height: 1; }
+.powered .g { width: 64px; height: 48px; margin: 0 auto; }
 .powered h3 { font-size: 24px; margin: 10px 0 8px; }
 .powered p { color: var(--muted); margin: 0 auto; max-width: 600px; }
 
