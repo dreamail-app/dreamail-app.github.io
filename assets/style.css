@@ -141,6 +141,9 @@ code { font: 14.5px/1.4 ui-monospace, "SF Mono", Menlo, monospace; background: v
 .final { text-align: center; padding: 96px 0; }
 .final h2 { font-size: clamp(30px, 5vw, 46px); letter-spacing: -0.02em; margin: 0 0 12px; }
 .final p { color: var(--muted); font-size: 19px; margin: 0 0 26px; }
+.final .support-lead { font-size: 15px; margin: 40px 0 14px; }
+.support { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.support img { height: 40px; width: auto; display: block; }
 
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 28px 0 44px; }
 footer .cols { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
