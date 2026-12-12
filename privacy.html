@@ -19,7 +19,7 @@
 
     <main class="doc">
       <h1>Privacy policy</h1>
-      <p class="updated">Last updated: 8 December 2026</p>
+      <p class="updated">Last updated: 12 December 2026</p>
 
       <p>DreaMail is a mail client that runs on your Mac. This policy explains which Google user data DreaMail accesses, how it uses, stores and shares that data, and how you can delete it.</p>
 
@@ -33,6 +33,7 @@
         <li><strong>Google Chat</strong> (optional): your conversations, messages, reactions and read state, to show and send Chat messages.</li>
         <li><strong>Google Calendar</strong> (optional): your calendars and events, to show your schedule and answer invitations.</li>
         <li><strong>Google Contacts</strong> (optional): your contacts and "Other contacts", for address suggestions and the Contacts panel.</li>
+        <li><strong>Google Drive</strong> (optional, asked the first time you use a Drive feature): the names, folders, types, sizes, thumbnails and sharing settings of your Drive files, to save attachments to Drive, move them to a folder, pick files to insert in a message, and check that the recipients of a Drive link can open it. DreaMail uploads a file only when you save an attachment, upload a file or attach a file over 25 MB; it moves a file only when you choose a folder; it changes who can open a file only when you choose to share it in the dialog shown before sending. It downloads a file's content only when you insert it as an attachment.</li>
         <li><strong>Basic profile</strong>: your email address and name, to identify the connected account.</li>
       </ul>
 
@@ -47,6 +48,7 @@
       <ul>
         <li>A copy of your data is kept <strong>only on your Mac</strong>, in a local database encrypted with SQLCipher. The encryption key is stored in the macOS Keychain.</li>
         <li>Google sign-in tokens are stored in the macOS Keychain on this device only. They are not synced to iCloud and are excluded from backups. DreaMail never sees your Google password.</li>
+        <li>DreaMail keeps no copy of your Drive files or of their list: what the Drive windows show is read when you open them and kept in memory only.</li>
         <li>When you delete a message, a draft or an account in DreaMail, the corresponding local data is deleted and overwritten, not just hidden.</li>
       </ul>
 
@@ -55,6 +57,10 @@
         <li><strong>Google</strong>: DreaMail talks directly to Google's APIs from your Mac, over HTTPS, to read and change your data on your behalf.</li>
         <li><strong>AI providers (optional, off by default)</strong>: if you turn on AI features, the text needed for the task (for example the message you ask to summarise) is sent to the AI provider you choose, using your own key, or processed by a model running locally on your Mac. Silent automatic sorting never uses a cloud provider. Each provider's own privacy policy applies to what you send it.</li>
         <li><strong>Remote images</strong>: when a message with remote images is opened, the sender's servers can see that it was opened, as in any mail client. You can change this in Settings → Appearance.</li>
+        <li><strong>Sender logos</strong> (on by default, Settings → Appearance): for mail from a domain that passes strict sender authentication, your Mac looks up the domain's logo record and downloads its logo from the sender's side, as Gmail shows such logos. The DNS resolver and that server can see your IP address and that mail from that domain was shown. Never for mail in Spam, and not while remote images are set to Ask each time.</li>
+        <li><strong>Link previews in Google Chat</strong> (on by default, Settings → Appearance): your Mac downloads the linked web page to show its title and image under the message, so that site can see your IP address.</li>
+        <li><strong>Updates</strong>: the app checks GitHub, at most about once a day, for a new release, and downloads it from GitHub when you install it. GitHub sees your IP address; no Google data is sent.</li>
+        <li><strong>Diagnostics</strong>: Settings → Diagnostics builds a report that hides your addresses. It is sent only if you send it yourself.</li>
         <li>No other sharing takes place.</li>
       </ul>
 
