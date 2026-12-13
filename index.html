@@ -93,7 +93,7 @@
     "name": "Where is my mail stored, and is it safe?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "On your Mac, encrypted, with the key in the macOS Keychain. What you delete is wiped, not just hidden, and tracking pixels are blocked by default."
+     "text": "On your Mac, encrypted, with the key in the macOS Keychain. Mail that leaves that copy, such as mail deleted in Gmail or a removed account, is overwritten, not just hidden. Tracking pixels are blocked by default."
     }
    },
    {
@@ -133,7 +133,7 @@
     "name": "Why does macOS say it cannot verify DreaMail?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "The release is signed but not notarized by Apple yet. Open it once from System Settings → Privacy & Security → Open Anyway; after that it opens normally, and updates install without asking again."
+     "text": "The release is signed but not notarized by Apple yet. Open it once from System Settings → Privacy & Security → Open Anyway; after that it opens normally."
     }
    },
    {
@@ -315,7 +315,7 @@
         </div>
         <p class="reveal" style="text-align:center;margin:-24px 0 48px"><span class="nope"><span class="sr">No </span>DreaMail server</span> &nbsp; <span class="nope"><span class="sr">no </span>analytics</span> &nbsp; <span class="nope"><span class="sr">no </span>trackers</span></p>
         <div class="grid">
-          <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></div><h4>Encrypted on disk</h4><p>The local copy is encrypted, with its key in the macOS Keychain. What you delete is wiped, not just hidden.</p></div>
+          <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></div><h4>Encrypted on disk</h4><p>The local copy is encrypted, with its key in the macOS Keychain. What leaves it is overwritten, not just hidden; Trash works as in Gmail.</p></div>
           <div class="card reveal d1"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></div><h4>Your own Google sign-in</h4><p>OAuth with PKCE. DreaMail never sees your password; tokens stay in this Mac's Keychain.</p></div>
           <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 4.5 5.8v5.4c0 4.8 3.2 8.6 7.5 10 4.3-1.4 7.5-5.2 7.5-10V5.8z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg></div><h4>Safe HTML mail</h4><p>Scripts off, a strict content policy, attachments under macOS's safety checks. Hover a link to see where it really goes.</p></div>
           <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/><path d="m4 20 16-16"/></svg></div><h4>No tracking pixels</h4><p>Hidden images that tell a sender you opened the mail are removed before it is shown, and never fetched. On by default.</p></div>
@@ -351,12 +351,12 @@
           <details><summary>Which Macs does it run on?</summary><p>macOS 27 or later, on a Mac with Apple silicon. Intel Macs are not supported.</p></details>
           <details><summary>Can I use several Gmail accounts?</summary><p>Yes, together in one inbox or one at a time.</p></details>
           <details><summary>Does it work offline?</summary><p>Yes. Your mail is kept on your Mac, so you can read and search it without a connection. What you do offline, such as archiving, labelling or sending, waits and syncs when you are back online.</p></details>
-          <details><summary>Where is my mail stored, and is it safe?</summary><p>On your Mac, encrypted, with the key in the macOS Keychain. What you delete is wiped, not just hidden, and tracking pixels are blocked by default.</p></details>
+          <details><summary>Where is my mail stored, and is it safe?</summary><p>On your Mac, encrypted, with the key in the macOS Keychain. Mail that leaves that copy, such as mail deleted in Gmail or a removed account, is overwritten, not just hidden. Tracking pixels are blocked by default.</p></details>
           <details><summary>Can I send encrypted email?</summary><p>Yes. OpenPGP is built in: sign and encrypt standard PGP/MIME mail that other OpenPGP apps can read, with your private keys in the Keychain.</p></details>
           <details><summary>Does DreaMail read my mail?</summary><p>No. There is no DreaMail server: the app on your Mac talks directly to Google. Nothing is sent to the project or its developers.</p></details>
           <details><summary>Does it work with accounts other than Gmail?</summary><p>No. DreaMail is built for Gmail and Google Workspace accounts, through the Gmail API, so labels, categories and threads work as in Gmail.</p></details>
           <details><summary>Is it free?</summary><p>Yes. DreaMail is open source under the MIT licence. If it is useful to you, you can support it on <a href="https://github.com/sponsors/bateman">GitHub Sponsors</a>, <a href="https://patreon.com/DreaMail">Patreon</a> or <a href="https://buymeacoffee.com/bateman">Buy Me a Coffee</a>.</p></details>
-          <details><summary>Why does macOS say it cannot verify DreaMail?</summary><p>The release is signed but not notarized by Apple yet. Open it once from System Settings → Privacy &amp; Security → Open Anyway; after that it opens normally, and updates install without asking again.</p></details>
+          <details><summary>Why does macOS say it cannot verify DreaMail?</summary><p>The release is signed but not notarized by Apple yet. Open it once from System Settings → Privacy &amp; Security → Open Anyway; after that it opens normally.</p></details>
           <details><summary>Why does Google say the app is not verified?</summary><p>Today each user connects DreaMail with their own free Google OAuth client, which Google does not verify. It is expected during setup: choose Advanced, then Continue.</p></details>
           <details><summary>Does the AI send my mail somewhere?</summary><p>Only if you turn it on and choose a hosted provider. By default it is off, or it can use a model running on your Mac. Automatic sorting never uses a cloud provider.</p></details>
         </div>
