@@ -11,6 +11,86 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/style.css?v=27">
+  <script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DreaMail",
+  "url": "https://dreamail.app/",
+  "description": "A native, local-first Gmail client for macOS: Gmail through its own API, with Google Chat, Calendar, Contacts and Drive, built-in OpenPGP and optional AI. No server, no telemetry.",
+  "applicationCategory": "CommunicationApplication",
+  "operatingSystem": "macOS 27 or later (Apple silicon)",
+  "image": "https://dreamail.app/assets/hero-light.png",
+  "downloadUrl": "https://github.com/dreamail-app/dreamail/releases/latest",
+  "installUrl": "https://github.com/dreamail-app/dreamail/releases/latest",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  },
+  "sameAs": [
+   "https://github.com/dreamail-app/dreamail"
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Does DreaMail read my mail?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. There is no DreaMail server: the app on your Mac talks directly to Google. Nothing is sent to the project or its developers."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does it work with accounts other than Gmail?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. DreaMail is built for Gmail and Google Workspace accounts, through the Gmail API, so labels, categories and threads work as in Gmail."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is it free?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. DreaMail is open source under the MIT licence. If it is useful to you, you can support it on GitHub Sponsors, Patreon or Buy Me a Coffee."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Why does macOS say it cannot verify DreaMail?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "The release is signed but not notarized by Apple yet. Open it once from System Settings → Privacy & Security → Open Anyway; after that it opens normally, and updates install without asking again."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Why does Google say the app is not verified?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Today each user connects DreaMail with their own free Google OAuth client, which Google does not verify. It is expected during setup: choose Advanced, then Continue."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does the AI send my mail somewhere?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Only if you turn it on and choose a hosted provider. By default it is off, or it can use a model running on your Mac. Automatic sorting never uses a cloud provider."
+    }
+   }
+  ]
+ }
+]
+  </script>
   <script>document.documentElement.classList.remove('no-js')</script>
 </head>
 <body>
