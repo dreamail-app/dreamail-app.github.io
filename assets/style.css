@@ -206,8 +206,8 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-wid
 .mini div b { display: flex; align-items: center; gap: 10px; }
 .mini div b span { margin: 0; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: color-mix(in srgb, var(--accent) 13%, transparent); }
 .mini div b span svg.i { width: 19px; height: 19px; }
-/* Five items: one row of five on wide screens, one column below, so the columns always line up */
-@media (min-width: 1100px) { .mini { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; } .mini div b { flex-direction: column; align-items: flex-start; gap: 12px; } }
+/* Three items: one row of three on wide screens, in line with the tiles above; one column below */
+@media (min-width: 1100px) { .mini { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } .mini div b { flex-direction: column; align-items: flex-start; gap: 12px; } }
 .arrow svg.i { width: 34px; height: 34px; stroke-width: 1.6; }
 @media (max-width: 640px) { .diagram { flex-direction: column; gap: 10px; } .diagram .arrow svg.i { transform: rotate(90deg); } }
 
