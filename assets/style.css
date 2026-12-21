@@ -188,8 +188,10 @@ footer a { color: var(--muted); margin-right: 16px; }
 .tile.pad p { margin: 0; }
 /* 12 columns: w2/w3/w4/w6 are sixths, wq a quarter */
 .wq { grid-column: span 3; } .w2 { grid-column: span 4; } .w3 { grid-column: span 6; } .w4 { grid-column: span 8; } .w6 { grid-column: span 12; }
+/* First of two w2 tiles centred on their row */
+.pair-start { grid-column: 3 / span 4; }
 @media (max-width: 1100px) { .wq { grid-column: span 6; } }
-@media (max-width: 860px) { .bento { grid-template-columns: 1fr; } .wq, .w2, .w3, .w4, .w6 { grid-column: auto; } }
+@media (max-width: 860px) { .bento { grid-template-columns: 1fr; } .wq, .w2, .w3, .w4, .w6, .pair-start { grid-column: auto; } }
 
 /* Small icon features under the bento */
 .mini { display: grid; grid-template-columns: 1fr; gap: 26px 30px; margin-top: 40px; }
