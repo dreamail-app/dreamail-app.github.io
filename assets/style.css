@@ -253,7 +253,4 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-wid
 .c-tag-l { left: 12px; } .c-tag-d { right: 12px; }
 
 
-/* Keyboard strip in the Read row */
-.row .text .keys { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 16px 0 0; font-size: 15px; color: var(--muted); }
-kbd { display: inline-block; min-width: 26px; padding: 2px 7px; margin-right: 6px; text-align: center; font: 600 13.5px/1.4 ui-monospace, "SF Mono", Menlo, monospace; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; }
 .row + .mini { margin-top: 0; }
