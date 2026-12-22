@@ -19,7 +19,7 @@
   <link rel="canonical" href="https://dreamail.app/">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=33">
+  <link rel="stylesheet" href="assets/style.css?v=34">
   <script type="application/ld+json">
 [
  {
@@ -289,11 +289,9 @@
           <p>OpenPGP is built into DreaMail, on rPGP, a modern library written in Rust. Your private keys stay in the macOS Keychain.</p>
         </div>
         <div class="bento">
-          <div class="tile w2 pad"><h3>Read</h3><p>Encrypted messages are decrypted on your Mac. Signatures are verified and shown with a badge, and with a seal in the message list.</p></div>
-          <div class="tile w2 pad"><h3>Sign and encrypt</h3><p>Sign, or sign and encrypt, from the composer, with a default per account. Standard PGP/MIME that other OpenPGP apps read.</p></div>
-          <div class="tile w2 pad"><h3>Your keys</h3><p>Generate a key (a backup is required) or import yours and your contacts' public keys. Export your public key to share it.</p></div>
-          <div class="tile w2 pad pair-start"><h3>Signatures that still verify</h3><p>Gmail's API rewrites messages and breaks signatures, so signed mail goes out through Gmail's own SMTP server, untouched.</p></div>
-          <div class="tile w2 pad"><h3>Modern cryptography only</h3><p>Current keys and encryption format. Old, weak algorithms are refused, and weak keys are flagged on import.</p></div>
+          <div class="tile w2 pad"><h3>Read and verify</h3><p>Encrypted mail is decrypted on your Mac. Verified signatures get a badge, and a seal in the list.</p></div>
+          <div class="tile w2 pad"><h3>Sign and encrypt</h3><p>From the composer. Mail goes out through Gmail's own SMTP server, untouched, so signatures still verify.</p></div>
+          <div class="tile w2 pad"><h3>Your keys</h3><p>Generate a key, or import yours and your contacts'. Modern algorithms only; weak keys are flagged on import.</p></div>
         </div>
       </div>
     </section>
@@ -312,12 +310,9 @@
         <div class="grid">
           <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></div><h3>Encrypted on disk</h3><p>The local copy is encrypted, with its key in the macOS Keychain. What leaves it is overwritten, not just hidden; Trash works as in Gmail.</p></div>
           <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></div><h3>Your own Google client</h3><p>You sign in through a Google client you create for yourself. DreaMail never sees your password; the token stays in this Mac's Keychain.</p></div>
-          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 4.5 5.8v5.4c0 4.8 3.2 8.6 7.5 10 4.3-1.4 7.5-5.2 7.5-10V5.8z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg></div><h3>Safe HTML mail</h3><p>Scripts off, a strict content policy, attachments under macOS's safety checks. Hover a link to see where it really goes.</p></div>
           <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/><path d="m4 20 16-16"/></svg></div><h3>No tracking pixels</h3><p>Hidden images that tell a sender you opened the mail are removed before it is shown, and never fetched. On by default.</p></div>
-          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2h.01"/></svg></div><h3>Warnings, as in Gmail</h3><p>A link that says one site and goes to another asks first. So does a sender whose name pretends to be someone else.</p></div>
-          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/><path d="M8 21h8"/></svg></div><h3>Safe unsubscribe</h3><p>One-click unsubscribe only for senders Gmail has verified, and only to public addresses.</p></div>
         </div>
-        <p class="after">Read the <a href="privacy.html">privacy policy</a>.</p>
+        <p class="after">Also safe HTML mail, warnings for misleading links and senders, and safe unsubscribe. Read the <a href="privacy.html">privacy policy</a>.</p>
       </div>
     </section>
 
@@ -329,7 +324,7 @@
         </div>
         <div class="steps">
           <!-- shortcut: version, size, date, download, release notes and checksum links are per release; update them with each release -->
-          <div class="step"><h3>Download</h3><p>Download the installer and drag DreaMail into Applications.</p><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><p class="meta">Version 0.14.0 · 21 MB · 21 December 2026<br><a href="https://github.com/dreamail-app/dreamail/releases/tag/v0.14.0">Release notes</a> · <a href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/SHA256SUMS">SHA-256 checksums</a></p><p class="brew">With Homebrew:</p><div class="cmd"><code id="brew">brew install --cask dreamail-app/tap/dreamail</code><button type="button" class="copy" data-copy="brew" aria-live="polite">Copy</button></div></div>
+          <div class="step"><h3>Download</h3><p>Download the installer and drag DreaMail into Applications.</p><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><p class="meta">Version 0.14.0 · 21 MB · 21 December 2026<br><a href="https://github.com/dreamail-app/dreamail/releases/tag/v0.14.0">Release notes</a> · <a href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/SHA256SUMS">SHA-256 checksums</a></p><p class="brew">With Homebrew:</p><div class="cmd"><code id="brew">brew install --cask dreamail-app/<wbr>tap/<wbr>dreamail</code><button type="button" class="copy" data-copy="brew" aria-live="polite">Copy</button></div></div>
           <div class="step"><h3>Open it</h3><p>The first time, macOS says it cannot verify the app (it is signed, not yet notarized by Apple): click Done, then <b>System Settings → Privacy &amp; Security → Open Anyway</b>. Only once.</p></div>
           <div class="step"><h3>Try it, then connect Gmail</h3><p>Choose <b>Try demo inbox</b>, no account needed. For your mail, create your own free Google client with the <a href="https://github.com/dreamail-app/dreamail#one-time-google-setup-5-minutes">one-time setup</a>, about five minutes. Google will say the app is not verified: that is expected, choose <b>Advanced → Continue</b>.</p></div>
         </div>
@@ -385,9 +380,15 @@
     (function () {
       document.querySelectorAll('.copy').forEach(function (b) {
         b.addEventListener('click', function () {
-          navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent).then(function () {
-            b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500);
-          });
+          var code = document.getElementById(b.dataset.copy);
+          var done = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy'; }, 2000); };
+          // No clipboard access: select the command so the visitor can copy it
+          var select = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); done('Press ⌘C');
+          };
+          if (!navigator.clipboard) return select();
+          navigator.clipboard.writeText(code.textContent).then(function () { done('Copied'); }, select);
         });
       });
       var cmp = document.getElementById('compare');
