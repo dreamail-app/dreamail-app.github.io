@@ -19,7 +19,7 @@
   <link rel="canonical" href="https://dreamail.app/">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=32">
+  <link rel="stylesheet" href="assets/style.css?v=33">
   <script type="application/ld+json">
 [
  {
@@ -167,6 +167,7 @@
         <a href="#ai">AI</a>
         <a href="#openpgp">OpenPGP</a>
         <a href="#privacy">Privacy</a>
+        <a class="m-only" href="#faq">FAQ</a>
         <a class="gh" href="https://github.com/dreamail-app/dreamail"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
         <a class="btn primary" href="#get">Get DreaMail</a>
       </nav>
@@ -179,29 +180,28 @@
         <img class="icon reveal" src="assets/icon-208.webp" alt="DreaMail icon" width="208" height="208">
         <p class="eyebrow reveal d1">Free and open source · for macOS</p>
         <h1 class="reveal d1">Gmail, as a real&nbsp;Mac&nbsp;app.</h1>
-        <p class="lead reveal d2">DreaMail is a native, local-first Gmail client. Fast, keyboard-driven and private: your mail stays on your Mac and talks only to Google.</p>
+        <p class="lead reveal d2">DreaMail is a native, local-first Gmail client. Fast, keyboard-driven and private: your mail stays on your Mac, and the app talks only to Google.</p>
         <div class="btns reveal d3">
           <a class="btn primary" href="#get">Get DreaMail</a>
-          <a class="btn" href="https://github.com/dreamail-app/dreamail">View the source</a>
+          <a class="btn" href="https://github.com/dreamail-app/dreamail">View on GitHub</a>
         </div>
         <p class="note reveal d3">Free download · macOS 27 or later on Apple silicon · try it first on a demo mailbox</p>
         <div class="hero-shot">
           <div class="frame compare" id="compare" style="--pos:50%">
-            <img class="c-light" src="assets/hero-light.webp" fetchpriority="high" alt="DreaMail in light appearance: sidebar, message list, a conversation and the Google Chat panel, demo mailbox" width="2000" height="1230">
-            <img class="c-dark" src="assets/hero-dark.webp" alt="The same view in dark appearance" width="2000" height="1230">
+            <picture><source media="(max-width: 640px)" srcset="assets/hero-light-m.webp" width="780" height="900"><img class="c-light" src="assets/hero-light.webp" fetchpriority="high" alt="DreaMail in light appearance: sidebar, message list, a conversation and the Google Chat panel, demo mailbox" width="2000" height="1230"></picture>
+            <picture><source media="(max-width: 640px)" srcset="assets/hero-dark-m.webp" width="780" height="900"><img class="c-dark" src="assets/hero-dark.webp" alt="The same view in dark appearance" width="2000" height="1230"></picture>
             <span class="c-tag c-tag-l">Light</span><span class="c-tag c-tag-d">Dark</span>
             <div class="c-handle" role="slider" tabindex="0" aria-label="Drag to compare light and dark appearance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span></span></div>
           </div>
         </div>
-        <div class="strip reveal">
-          <span>Built on the Gmail API</span>
+        <div class="strip">
           <span>No DreaMail server</span>
           <span>No telemetry</span>
           <span>Encrypted on your Mac</span>
           <span>AI with the model you choose</span>
           <span>OpenPGP built in</span>
         </div>
-        <div class="powered reveal">
+        <div class="powered">
           <img class="g" src="assets/gmail.svg" alt="Gmail logo" width="64" height="48">
           <h2>Powered by the Gmail API</h2>
           <p>DreaMail is not a generic IMAP client. It speaks Gmail's own API, so labels, categories, threads, filters and search work exactly as they do in Gmail.</p>
@@ -213,27 +213,33 @@
       <div class="wrap">
         <div class="chapter-head reveal">
           <h2>Your Gmail, the way it works on the web.</h2>
-          <p>Labels, categories, threads and shortcuts behave like Gmail, inside a window that behaves like the Mac.</p>
+          <p>In a window that behaves like a Mac app.</p>
         </div>
 
         <div class="row">
-          <div class="text reveal">
+          <div class="text">
             
             <h3>Read without losing your place</h3>
             <p>A reading pane next to the list, or the whole window for one conversation. Light and dark, as your Mac is.</p>
-            <ul><li>Gmail's keyboard shortcuts and a command palette</li><li>Gmail's search syntax, also offline</li></ul>
+            <ul><li>Gmail's keyboard shortcuts and a command palette</li><li>Gmail's search syntax, also offline</li><li>Filters in one row above the list, saved as views</li><li>Reactions with an emoji, as in Gmail</li></ul>
+            <p class="keys"><span><kbd>e</kbd> Archive</span><span><kbd>r</kbd> Reply</span><span><kbd>c</kbd> Compose</span><span><kbd>/</kbd> Search</span></p>
           </div>
-          <div class="reveal zoom d1"><div class="frame"><img src="assets/read-083.webp" alt="Reading a conversation with reactions in DreaMail" width="1600" height="984" loading="lazy"></div></div>
+          <div class="reveal zoom d1"><div class="frame"><picture><source media="(max-width: 640px)" srcset="assets/read-m.webp" width="640" height="440"><img src="assets/read-083.webp" alt="Reading a conversation with reactions in DreaMail" width="1600" height="984" loading="lazy"></picture></div></div>
         </div>
 
         <div class="row flip">
-          <div class="text reveal">
+          <div class="text">
             
             <h3>Write, schedule, take it back</h3>
             <p>The composer opens over your inbox, so you never lose context.</p>
-            <ul><li>Undo send, scheduled send, Send + archive</li><li>Help me schedule, with your Google Calendar</li><li>Send from another provider's address through its own mail server</li></ul>
+            <ul><li>Undo send, scheduled send, Send + archive</li><li>Help me schedule, with your Google Calendar</li><li>Send from another provider's address through its own mail server</li><li>Files from Google Drive, attachments saved to Drive</li></ul>
           </div>
-          <div class="reveal zoom d1"><div class="frame"><img src="assets/write-083.webp" alt="Writing a message with Help me write in DreaMail" width="1600" height="984" loading="lazy"></div></div>
+          <div class="reveal zoom d1"><div class="frame"><picture><source media="(max-width: 640px)" srcset="assets/write-m.webp" width="686" height="638"><img src="assets/write-083.webp" alt="Writing a message with Help me write in DreaMail" width="1600" height="984" loading="lazy"></picture></div></div>
+        </div>
+        <div class="mini">
+          <div><b><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M5 4.5 7.5 2.5M19 4.5l-2.5-2"/></svg></span>Snooze and reminders</b><p>Bring a conversation back when you need it.</p></div>
+          <div><b><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span>Act from notifications</b><p>Archive, reply or copy a code, also in the notch.</p></div>
+          <div><b><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 19.5c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5"/><path d="M15.5 5.3a3.5 3.5 0 0 1 0 6.4M18 14.8c1.7.8 2.9 2.4 3.5 4.7"/></svg></span>Several accounts</b><p>Together in one inbox, or one at a time.</p></div>
         </div>
 
       </div>
@@ -243,20 +249,20 @@
       <div class="wrap">
         <div class="chapter-head reveal">
           <p class="eyebrow">AI assistant</p>
-          <h2>An AI that writes like you, with the model you choose.</h2>
+          <h2>An AI that writes in your tone, with the model you choose.</h2>
           <p>Write, rewrite, summarise and ask about your mail. Run it on your Mac, or connect the provider you already use, with your own key.</p>
         </div>
-        <div class="providers reveal">
+        <div class="providers">
           <div class="pgroup"><span class="plabel">On your Mac</span><span class="chip">Apple Intelligence</span><span class="chip">Ollama</span></div>
           <div class="pgroup"><span class="plabel">Cloud, with your key</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Gemini</span><span class="chip">Grok</span><span class="chip">OpenRouter</span><span class="chip">Custom endpoint</span></div>
         </div>
         <div class="bento">
-          <div class="tile w3 reveal"><h3>Help me write</h3><p>Describe the message and get a draft. Then refine it: Polish, Formalize, Friendly, Shorten, Elaborate, or your own instruction, with Undo between versions. It keeps your draft's language and follows the conversation's tone.</p><div class="pic"><img src="assets/crop-hmw.webp" alt="Help me write in the DreaMail composer" width="624" height="570" loading="lazy"></div></div>
-          <div class="tile w3 reveal d1"><h3>Suggestions as you type</h3><p>Grey text after the cursor, as in Gmail's Smart Compose: press Tab to accept it. Off until you turn it on.</p><div class="pic"><img src="assets/crop-suggest.webp" alt="A writing suggestion in grey after the cursor" width="624" height="570" loading="lazy"></div></div>
-          <div class="tile wq pad reveal"><h3>Summaries</h3><p>Long threads, summed up in a few lines.</p></div>
-          <div class="tile wq pad reveal d1"><h3>Ask AI</h3><p>Ask questions about your mail and get answers with the conversations they come from. Each e-mail gets its own chat.</p></div>
-          <div class="tile wq pad reveal d2"><h3>Triage</h3><p>Sorting suggestions for your inbox. Automatic sorting only ever uses a model on your Mac.</p></div>
-          <div class="tile wq pad reveal d3"><h3>Your mail, your rules</h3><p>AI is off until you turn it on. With Apple Intelligence or Ollama, nothing leaves your Mac.</p></div>
+          <div class="tile w3"><h3>Help me write</h3><p>Describe the message and get a draft. Polish, shorten or rephrase it in one click, with Undo between versions.</p><div class="pic"><img src="assets/crop-hmw.webp" alt="Help me write in the DreaMail composer" width="624" height="570" loading="lazy"></div></div>
+          <div class="tile w3"><h3>Suggestions as you type</h3><p>Grey text after the cursor, as in Gmail's Smart Compose: press Tab to accept it. Off until you turn it on.</p><div class="pic"><img src="assets/crop-suggest.webp" alt="A writing suggestion in grey after the cursor" width="624" height="570" loading="lazy"></div></div>
+          <div class="tile wq pad"><h3>Summaries</h3><p>Long threads, summed up in a few lines.</p></div>
+          <div class="tile wq pad"><h3>Ask AI</h3><p>Ask questions about your mail and get answers with the conversations they come from. Each message gets its own chat.</p></div>
+          <div class="tile wq pad"><h3>Triage</h3><p>Sorting suggestions for your inbox. Automatic sorting only ever uses a model on your Mac.</p></div>
+          <div class="tile wq pad"><h3>Your mail, your rules</h3><p>AI is off until you turn it on. With Apple Intelligence or Ollama, nothing leaves your Mac.</p></div>
         </div>
       </div>
     </section>
@@ -268,17 +274,9 @@
           <p>The rest of your Google day, in the same app.</p>
         </div>
         <div class="bento">
-          <div class="tile w2 reveal"><h3>Google Chat</h3><p>Conversations and spaces in a panel next to your mail, with reactions, photos, files and link previews.</p><div class="pic"><img src="assets/crop-chat.webp" alt="A Google Chat conversation with photos and files in DreaMail" width="732" height="1042" loading="lazy"></div></div>
-          <div class="tile w2 reveal d1"><h3>Google Calendar</h3><p>A side panel for your day: create and edit events, and answer invitations from the message.</p><div class="pic"><img src="assets/crop-calendar.webp" alt="The DreaMail Calendar panel, day view" width="672" height="1050" loading="lazy"></div></div>
-          <div class="tile w2 reveal d2"><h3>Google Contacts</h3><p>Your contacts and "Other contacts" with their photos, in suggestions and in a Contacts panel.</p><div class="pic"><img src="assets/crop-contacts.webp" alt="The DreaMail Contacts panel" width="732" height="1032" loading="lazy"></div></div>
-          <div class="tile w2 pad reveal"><h3>Google Drive</h3><p>Insert files from Drive in a message, and save attachments to Drive, as in Gmail.</p></div>
-          <div class="tile w2 pad reveal d1"><h3>Filters you can see</h3><p>Categories, labels, unread, archived: combine them in one row above the list, and save the result as a view.</p></div>
-          <div class="tile w2 pad reveal d2"><h3>Reactions</h3><p>React to a message with an emoji, as in Gmail: six quick ones, and a "+" for any other.</p></div>
-        </div>
-        <div class="mini">
-          <div class="reveal"><b><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M5 4.5 7.5 2.5M19 4.5l-2.5-2"/></svg></span>Snooze and reminders</b><p>Bring a conversation back when you need it.</p></div>
-          <div class="reveal d1"><b><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span>Act from notifications</b><p>Archive, reply or copy a code, also in the notch.</p></div>
-          <div class="reveal d2"><b><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 19.5c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5"/><path d="M15.5 5.3a3.5 3.5 0 0 1 0 6.4M18 14.8c1.7.8 2.9 2.4 3.5 4.7"/></svg></span>Several accounts</b><p>Together in one inbox, or one at a time.</p></div>
+          <div class="tile w2"><h3>Google Chat</h3><p>Conversations and spaces in a panel next to your mail, with reactions, photos, files and link previews.</p><div class="pic"><img src="assets/crop-chat.webp" alt="A Google Chat conversation with photos and files in DreaMail" width="732" height="1042" loading="lazy"></div></div>
+          <div class="tile w2"><h3>Google Calendar</h3><p>A side panel for your day: create and edit events, and answer invitations from the message.</p><div class="pic"><img src="assets/crop-calendar.webp" alt="The DreaMail Calendar panel, day view" width="672" height="1050" loading="lazy"></div></div>
+          <div class="tile w2"><h3>Google Contacts</h3><p>Your contacts and "Other contacts" with their photos, in suggestions and in a Contacts panel.</p><div class="pic"><img src="assets/crop-contacts.webp" alt="The DreaMail Contacts panel" width="732" height="1032" loading="lazy"></div></div>
         </div>
       </div>
     </section>
@@ -291,11 +289,11 @@
           <p>OpenPGP is built into DreaMail, on rPGP, a modern library written in Rust. Your private keys stay in the macOS Keychain.</p>
         </div>
         <div class="bento">
-          <div class="tile w2 pad reveal"><h3>Read</h3><p>Encrypted messages are decrypted on your Mac. Signatures are verified and shown with a badge, and with a seal in the message list.</p></div>
-          <div class="tile w2 pad reveal d1"><h3>Sign and encrypt</h3><p>Sign, or sign and encrypt, from the composer, with a default per account. Standard PGP/MIME that other OpenPGP apps read.</p></div>
-          <div class="tile w2 pad reveal d2"><h3>Your keys</h3><p>Generate a key (a backup is required) or import yours and your contacts' public keys. Export your public key to share it.</p></div>
-          <div class="tile w2 pad pair-start reveal"><h3>Signatures that still verify</h3><p>Gmail's API rewrites messages and breaks signatures, so signed mail goes out through Gmail's own SMTP server, untouched.</p></div>
-          <div class="tile w2 pad reveal d1"><h3>Modern cryptography only</h3><p>Current keys and encryption format. Old, weak algorithms are refused, and weak keys are flagged on import.</p></div>
+          <div class="tile w2 pad"><h3>Read</h3><p>Encrypted messages are decrypted on your Mac. Signatures are verified and shown with a badge, and with a seal in the message list.</p></div>
+          <div class="tile w2 pad"><h3>Sign and encrypt</h3><p>Sign, or sign and encrypt, from the composer, with a default per account. Standard PGP/MIME that other OpenPGP apps read.</p></div>
+          <div class="tile w2 pad"><h3>Your keys</h3><p>Generate a key (a backup is required) or import yours and your contacts' public keys. Export your public key to share it.</p></div>
+          <div class="tile w2 pad pair-start"><h3>Signatures that still verify</h3><p>Gmail's API rewrites messages and breaks signatures, so signed mail goes out through Gmail's own SMTP server, untouched.</p></div>
+          <div class="tile w2 pad"><h3>Modern cryptography only</h3><p>Current keys and encryption format. Old, weak algorithms are refused, and weak keys are flagged on import.</p></div>
         </div>
       </div>
     </section>
@@ -306,21 +304,20 @@
           <h2>Private by construction.</h2>
           <p>There is nothing in between: your Mac talks to Google, and that's it.</p>
         </div>
-        <div class="diagram reveal">
+        <div class="diagram">
           <div class="node"><b>Your Mac</b><small>DreaMail + encrypted copy</small></div>
           <div class="arrow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5h15M15.5 5 19 8.5 15.5 12"/><path d="M20 15.5H5M8.5 12 5 15.5 8.5 19"/></svg></div>
           <div class="node"><b>Google</b><small>Gmail, Chat, Calendar, Contacts</small></div>
         </div>
-        <p class="reveal" style="text-align:center;margin:-24px 0 48px"><span class="nope"><span class="sr">No </span>DreaMail server</span> &nbsp; <span class="nope"><span class="sr">no </span>analytics</span> &nbsp; <span class="nope"><span class="sr">no </span>trackers</span></p>
         <div class="grid">
-          <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></div><h3>Encrypted on disk</h3><p>The local copy is encrypted, with its key in the macOS Keychain. What leaves it is overwritten, not just hidden; Trash works as in Gmail.</p></div>
-          <div class="card reveal d1"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></div><h3>Your own Google sign-in</h3><p>OAuth with PKCE. DreaMail never sees your password; tokens stay in this Mac's Keychain.</p></div>
-          <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 4.5 5.8v5.4c0 4.8 3.2 8.6 7.5 10 4.3-1.4 7.5-5.2 7.5-10V5.8z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg></div><h3>Safe HTML mail</h3><p>Scripts off, a strict content policy, attachments under macOS's safety checks. Hover a link to see where it really goes.</p></div>
-          <div class="card reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/><path d="m4 20 16-16"/></svg></div><h3>No tracking pixels</h3><p>Hidden images that tell a sender you opened the mail are removed before it is shown, and never fetched. On by default.</p></div>
-          <div class="card reveal d1"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2h.01"/></svg></div><h3>Warnings, as in Gmail</h3><p>A link that says one site and goes to another asks first. So does a sender whose name pretends to be someone else.</p></div>
-          <div class="card reveal d2"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/><path d="M8 21h8"/></svg></div><h3>Safe unsubscribe</h3><p>One-click unsubscribe only for senders Gmail has verified, and only to public addresses.</p></div>
+          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></div><h3>Encrypted on disk</h3><p>The local copy is encrypted, with its key in the macOS Keychain. What leaves it is overwritten, not just hidden; Trash works as in Gmail.</p></div>
+          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></svg></div><h3>Your own Google client</h3><p>You sign in through a Google client you create for yourself. DreaMail never sees your password; the token stays in this Mac's Keychain.</p></div>
+          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 4.5 5.8v5.4c0 4.8 3.2 8.6 7.5 10 4.3-1.4 7.5-5.2 7.5-10V5.8z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg></div><h3>Safe HTML mail</h3><p>Scripts off, a strict content policy, attachments under macOS's safety checks. Hover a link to see where it really goes.</p></div>
+          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/><path d="m4 20 16-16"/></svg></div><h3>No tracking pixels</h3><p>Hidden images that tell a sender you opened the mail are removed before it is shown, and never fetched. On by default.</p></div>
+          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2h.01"/></svg></div><h3>Warnings, as in Gmail</h3><p>A link that says one site and goes to another asks first. So does a sender whose name pretends to be someone else.</p></div>
+          <div class="card"><div class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/><path d="M8 21h8"/></svg></div><h3>Safe unsubscribe</h3><p>One-click unsubscribe only for senders Gmail has verified, and only to public addresses.</p></div>
         </div>
-        <p class="reveal" style="text-align:center;margin-top:28px">Read the <a href="privacy.html">privacy policy</a>.</p>
+        <p class="after">Read the <a href="privacy.html">privacy policy</a>.</p>
       </div>
     </section>
 
@@ -331,18 +328,19 @@
           <p>Free and open source, for macOS 27 or later on a Mac with Apple silicon.</p>
         </div>
         <div class="steps">
-          <div class="step reveal"><h3>Download</h3><p>Get <a href="https://github.com/dreamail-app/dreamail/releases/latest">the latest DMG</a> and drag DreaMail into Applications. Or, with Homebrew: <code>brew install --cask dreamail-app/tap/dreamail</code></p></div>
-          <div class="step reveal d1"><h3>Open it</h3><p>The first time, macOS says it cannot verify the app: click Done, then <b>System Settings → Privacy &amp; Security → Open Anyway</b>. Only once.</p></div>
-          <div class="step reveal d2"><h3>Try it, then connect Gmail</h3><p>Choose <b>Try demo inbox</b>, no account needed. For your mail, follow the <a href="https://github.com/dreamail-app/dreamail#one-time-google-setup-5-minutes">one-time Google setup</a>, about five minutes.</p></div>
+          <!-- shortcut: version, size, date and link are per release; update them with each release -->
+          <div class="step"><h3>Download</h3><p>Download the installer and drag DreaMail into Applications.</p><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><p class="meta">Version 0.14.0 · 21 MB · 21 December 2026</p><p class="brew">With Homebrew:</p><div class="cmd"><code id="brew">brew install --cask dreamail-app/tap/dreamail</code><button type="button" class="copy" data-copy="brew" aria-live="polite">Copy</button></div></div>
+          <div class="step"><h3>Open it</h3><p>The first time, macOS says it cannot verify the app (it is signed, not yet notarized by Apple): click Done, then <b>System Settings → Privacy &amp; Security → Open Anyway</b>. Only once.</p></div>
+          <div class="step"><h3>Try it, then connect Gmail</h3><p>Choose <b>Try demo inbox</b>, no account needed. For your mail, create your own free Google client with the <a href="https://github.com/dreamail-app/dreamail#one-time-google-setup-5-minutes">one-time setup</a>, about five minutes. Google will say the app is not verified: that is expected, choose <b>Advanced → Continue</b>.</p></div>
         </div>
-        <p class="reveal" style="text-align:center;margin-top:28px">Prefer to build it yourself? See <a href="https://github.com/dreamail-app/dreamail#build-from-source">the README</a>.</p>
+        <p class="after">Open source under the MIT licence, maintained by <a href="https://github.com/bateman">@bateman</a>. Prefer to build it yourself? See <a href="https://github.com/dreamail-app/dreamail#build-from-source">the README</a>.</p>
       </div>
     </section>
 
     <section class="chapter" id="faq">
       <div class="wrap">
         <div class="chapter-head reveal"><h2>Questions.</h2></div>
-        <div class="faq reveal">
+        <div class="faq">
           <details><summary>Is there a native Gmail app for Mac?</summary><p>Yes. DreaMail is a native macOS app for Gmail and Google Workspace, built on the Gmail API. It is free and open source.</p></details>
           <details><summary>How is DreaMail different from Apple Mail?</summary><p>Apple Mail reaches Gmail over IMAP, where labels become folders and Gmail's own features, such as its categories, snooze and search operators, are not there. DreaMail speaks Gmail's own API, so labels, categories, threads, filters, search and shortcuts work as they do in Gmail.</p></details>
           <details><summary>Which Macs does it run on?</summary><p>macOS 27 or later, on a Mac with Apple silicon. Intel Macs are not supported.</p></details>
@@ -363,8 +361,8 @@
     <section class="final">
       <div class="wrap reveal">
         <h2>Gmail, at home on your Mac.</h2>
-        <p>Download it and try it on the demo mailbox, no Google account needed.</p>
-        <div class="btns"><a class="btn primary" href="#get">Get DreaMail</a><a class="btn" href="https://github.com/dreamail-app/dreamail">GitHub</a></div>
+        <p>Download it and try it on the demo mailbox, no Google account needed. <a href="#get">The three steps</a>.</p>
+        <div class="btns"><a class="btn primary" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><a class="btn" href="https://github.com/dreamail-app/dreamail">View on GitHub</a></div>
         <p class="support-lead">Free and open source. Like it? Support it:</p>
         <div class="support">
           <a href="https://github.com/sponsors/bateman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/support-github-dark.png"><img src="assets/support-github-light.png" alt="Sponsor on GitHub" height="40"></picture></a>
@@ -385,6 +383,13 @@
 
   <script>
     (function () {
+      document.querySelectorAll('.copy').forEach(function (b) {
+        b.addEventListener('click', function () {
+          navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent).then(function () {
+            b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+          });
+        });
+      });
       var cmp = document.getElementById('compare');
       if (cmp) {
         var handle = cmp.querySelector('.c-handle');
