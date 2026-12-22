@@ -19,7 +19,7 @@
   <link rel="canonical" href="https://dreamail.app/">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=34">
+  <link rel="stylesheet" href="assets/style.css?v=35">
   <script type="application/ld+json">
 [
  {
@@ -167,7 +167,7 @@
         <a href="#ai">AI</a>
         <a href="#openpgp">OpenPGP</a>
         <a href="#privacy">Privacy</a>
-        <a class="m-only" href="#faq">FAQ</a>
+        <a href="#faq">FAQ</a>
         <a class="gh" href="https://github.com/dreamail-app/dreamail"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
         <a class="btn primary" href="#get">Get DreaMail</a>
       </nav>
@@ -177,34 +177,27 @@
   <main>
     <section class="hero">
       <div class="wrap">
-        <img class="icon reveal" src="assets/icon-208.webp" alt="DreaMail icon" width="208" height="208">
-        <p class="eyebrow reveal d1">Free and open source · for macOS</p>
-        <h1 class="reveal d1">Gmail, as a real&nbsp;Mac&nbsp;app.</h1>
-        <p class="lead reveal d2">DreaMail is a native, local-first Gmail client. Fast, keyboard-driven and private: your mail stays on your Mac, and the app talks only to Google.</p>
-        <div class="btns reveal d3">
+        <img class="icon" src="assets/icon-208.webp" alt="DreaMail icon" width="208" height="208">
+        <p class="eyebrow">Free and open source · for macOS</p>
+        <h1>Gmail, as a real&nbsp;Mac&nbsp;app.</h1>
+        <p class="lead">DreaMail is a native, local-first Gmail client. Fast, keyboard-driven and private: your mail stays on your Mac, and the app talks only to Google.</p>
+        <div class="btns">
           <a class="btn primary" href="#get">Get DreaMail</a>
           <a class="btn" href="https://github.com/dreamail-app/dreamail">View on GitHub</a>
         </div>
-        <p class="note reveal d3">macOS 27 or later on Apple silicon · try it first on a demo mailbox · 5-minute Google setup for your own mail</p>
+        <p class="note">macOS 27 or later on Apple silicon · try it first on a demo mailbox · 5-minute Google setup for your own mail</p>
         <div class="hero-shot">
           <div class="frame compare" id="compare" style="--pos:50%">
             <picture><source media="(max-width: 640px)" srcset="assets/hero-light-m.webp" width="780" height="900"><img class="c-light" src="assets/hero-light.webp" fetchpriority="high" alt="DreaMail in light appearance: sidebar, message list, a conversation and the Google Chat panel, demo mailbox" width="2000" height="1230"></picture>
             <picture><source media="(max-width: 640px)" srcset="assets/hero-dark-m.webp" width="780" height="900"><img class="c-dark" src="assets/hero-dark.webp" alt="The same view in dark appearance" width="2000" height="1230"></picture>
             <span class="c-tag c-tag-l">Light</span><span class="c-tag c-tag-d">Dark</span>
-            <div class="c-handle" role="slider" tabindex="0" aria-label="Drag to compare light and dark appearance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span></span></div>
+            <div class="c-handle" role="slider" tabindex="0" aria-label="Drag to compare light and dark appearance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Light 50%, dark 50%"><span></span></div>
           </div>
         </div>
         <div class="strip">
           <span>No DreaMail server</span>
           <span>No telemetry</span>
           <span>Encrypted on your Mac</span>
-          <span>AI with the model you choose</span>
-          <span>OpenPGP built in</span>
-        </div>
-        <div class="powered">
-          <img class="g" src="assets/gmail.svg" alt="Gmail logo" width="64" height="48">
-          <h2>Powered by the Gmail API</h2>
-          <p>DreaMail is not a generic IMAP client. It speaks Gmail's own API, so labels, categories, threads, filters and search work exactly as they do in Gmail.</p>
         </div>
       </div>
     </section>
@@ -213,7 +206,7 @@
       <div class="wrap">
         <div class="chapter-head reveal">
           <h2>Your Gmail, the way it works on the web.</h2>
-          <p>In a window that behaves like a Mac app.</p>
+          <p>Not a generic IMAP client: DreaMail speaks Gmail's own API.</p>
         </div>
 
         <div class="row">
@@ -222,7 +215,7 @@
             <h3>Read without losing your place</h3>
             <p>A reading pane next to the list, or the whole window for one conversation. Light and dark, as your Mac is.</p>
             <ul><li>Gmail's keyboard shortcuts and a command palette</li><li>Gmail's search syntax, also offline</li><li>Filters in one row above the list, saved as views</li><li>Reactions with an emoji, as in Gmail</li></ul>
-            <p class="keys"><span><kbd>e</kbd> Archive</span><span><kbd>r</kbd> Reply</span><span><kbd>c</kbd> Compose</span><span><kbd>/</kbd> Search</span></p>
+            <p class="keys"><span><kbd>e</kbd> Archive</span><span><kbd>r</kbd> Reply</span><span><kbd>⌘K</kbd> Command palette</span><span><kbd>/</kbd> Search</span></p>
           </div>
           <div class="reveal zoom d1"><div class="frame"><picture><source media="(max-width: 640px)" srcset="assets/read-m.webp" width="640" height="440"><img src="assets/read-083.webp" alt="Reading a conversation with reactions in DreaMail" width="1600" height="984" loading="lazy"></picture></div></div>
         </div>
@@ -324,11 +317,11 @@
         </div>
         <div class="steps">
           <!-- shortcut: version, size, date, download, release notes and checksum links are per release; update them with each release -->
-          <div class="step"><h3>Download</h3><p>Download the installer and drag DreaMail into Applications.</p><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><p class="meta">Version 0.14.0 · 21 MB · 21 December 2026<br><a href="https://github.com/dreamail-app/dreamail/releases/tag/v0.14.0">Release notes</a> · <a href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/SHA256SUMS">SHA-256 checksums</a></p><p class="brew">With Homebrew:</p><div class="cmd"><code id="brew">brew install --cask dreamail-app/<wbr>tap/<wbr>dreamail</code><button type="button" class="copy" data-copy="brew" aria-live="polite">Copy</button></div></div>
+          <div class="step"><h3>Download</h3><p>Download the installer and drag DreaMail into Applications.</p><button type="button" class="btn primary share">Send to your Mac</button><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><p class="meta">Version 0.14.0 · 21 MB · 21 December 2026<br><a href="https://github.com/dreamail-app/dreamail/releases/tag/v0.14.0">Release notes</a> · <a href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/SHA256SUMS">SHA-256 checksums</a></p><p class="brew">With Homebrew:</p><div class="cmd"><code id="brew">brew install --cask dreamail-app/<wbr>tap/<wbr>dreamail</code><button type="button" class="copy" data-copy="brew" aria-live="polite">Copy</button></div></div>
           <div class="step"><h3>Open it</h3><p>The first time, macOS says it cannot verify the app (it is signed, not yet notarized by Apple): click Done, then <b>System Settings → Privacy &amp; Security → Open Anyway</b>. Only once.</p></div>
-          <div class="step"><h3>Try it, then connect Gmail</h3><p>Choose <b>Try demo inbox</b>, no account needed. For your mail, create your own free Google client with the <a href="https://github.com/dreamail-app/dreamail#one-time-google-setup-5-minutes">one-time setup</a>, about five minutes. Google will say the app is not verified: that is expected, choose <b>Advanced → Continue</b>.</p></div>
+          <div class="step"><h3>Try it, then connect Gmail</h3><p>Choose <b>Try demo inbox</b>, no account needed.</p><p>For your mail, create your own free Google client with the <a href="setup.html">one-time setup</a>, about five minutes. Google will say the app is not verified: that is expected, choose <b>Advanced → Continue</b>.</p></div>
         </div>
-        <p class="after">Open source under the MIT licence. Prefer to build it yourself? See <a href="https://github.com/dreamail-app/dreamail#build-from-source">the README</a>.</p>
+        <p class="after">Open source under the MIT licence. Prefer to build it yourself? See <a href="https://github.com/dreamail-app/dreamail#build-from-source">the README</a>. Stuck? <a href="https://github.com/dreamail-app/dreamail/issues/new/choose">Open an issue</a>.</p>
       </div>
     </section>
 
@@ -357,7 +350,8 @@
       <div class="wrap reveal">
         <h2>Gmail, at home on your Mac.</h2>
         <p>Download it and try it on the demo mailbox, no Google account needed. <a href="#get">The three steps</a>.</p>
-        <div class="btns"><a class="btn primary" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><a class="btn" href="https://github.com/dreamail-app/dreamail">View on GitHub</a></div>
+        <div class="btns"><button type="button" class="btn primary share">Send to your Mac</button><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><a class="btn" href="https://github.com/dreamail-app/dreamail">View on GitHub</a></div>
+        <p class="final-note">The first time, macOS asks once: System Settings → Privacy &amp; Security → Open Anyway.</p>
         <p class="support-lead">Free and open source. Like it? Support it:</p>
         <div class="support">
           <a href="https://github.com/sponsors/bateman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/support-github-dark.png"><img src="assets/support-github-light.png" alt="Sponsor on GitHub" height="40"></picture></a>
@@ -391,6 +385,13 @@
           navigator.clipboard.writeText(code.textContent).then(function () { done('Copied'); }, select);
         });
       });
+      document.querySelectorAll('.share').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var url = location.origin + location.pathname + '#get';
+          if (navigator.share) { navigator.share({ title: 'DreaMail for macOS', url: url }).catch(function () {}); return; }
+          location.href = 'mailto:?subject=' + encodeURIComponent('DreaMail for macOS') + '&body=' + encodeURIComponent(url);
+        });
+      });
       var cmp = document.getElementById('compare');
       if (cmp) {
         var handle = cmp.querySelector('.c-handle');
@@ -398,6 +399,7 @@
           pct = Math.max(0, Math.min(100, pct));
           cmp.style.setProperty('--pos', pct + '%');
           handle.setAttribute('aria-valuenow', Math.round(pct));
+          handle.setAttribute('aria-valuetext', 'Light ' + Math.round(pct) + '%, dark ' + Math.round(100 - pct) + '%');
         };
         var fromEvent = function (e) {
           var r = cmp.getBoundingClientRect();
@@ -421,6 +423,18 @@
       var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
       window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
       var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var navLinks = document.querySelectorAll('.links a[href^="#"]');
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            navLinks.forEach(function (a) {
+              if (a.getAttribute('href') === '#' + en.target.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+            });
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        document.querySelectorAll('main section').forEach(function (sec) { spy.observe(sec); });
+      }
       if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });

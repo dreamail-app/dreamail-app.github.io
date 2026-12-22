@@ -52,11 +52,10 @@ img { max-width: 100%; height: auto; display: block; }
 .brand img { width: 30px; height: 30px; border-radius: 7px; }
 .links { display: flex; align-items: center; gap: 22px; }
 .links a { color: var(--muted); text-decoration: none; font-size: 15px; padding: 8px 0; }
-.links a:not(.btn):hover { color: var(--text); }
+.links a:not(.btn):hover, .links a[aria-current] { color: var(--text); }
 .links a.gh { display: inline-flex; align-items: center; gap: 6px; }
 .links .btn { padding: 7px 14px; font-size: 14px; color: var(--accent-ink); }
-.links a.m-only { display: none; }
-@media (max-width: 640px) { .links a:not(.btn) { display: none; } .links a.m-only { display: inline; } }
+@media (max-width: 760px) { .links a:not(.btn) { display: none; } .links a[href="#faq"] { display: inline; } }
 
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
@@ -71,13 +70,13 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* Hero */
-.hero { text-align: center; padding: 72px 0 24px; position: relative; overflow: hidden; }
+.hero { text-align: center; padding: 48px 0 24px; position: relative; overflow: hidden; }
 .hero::before {
   content: ""; position: absolute; inset: -20% -10% auto; height: 520px; z-index: -1;
   background: radial-gradient(closest-side, color-mix(in srgb, var(--accent-2) 30%, transparent), transparent 70%);
 }
-.hero .icon { width: 104px; height: 104px; margin: 0 auto; border-radius: 24px; }
-.eyebrow { color: var(--accent); font-weight: 600; font-size: 16px; margin: 22px 0 6px; }
+.hero .icon { width: 72px; height: 72px; margin: 0 auto; border-radius: 17px; }
+.eyebrow { color: var(--accent); font-weight: 600; font-size: 16px; margin: 16px 0 6px; }
 .hero h1 { font-size: clamp(38px, 7vw, 66px); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 16px; }
 .hero p.lead { font-size: clamp(18px, 2.4vw, 22px); color: var(--muted); max-width: 700px; margin: 0 auto 28px; }
 .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
@@ -141,6 +140,9 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .cmd code { flex: 1; min-width: 0; padding: 6px 8px; }
 .copy { font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; min-height: 32px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
 @media (max-width: 640px) { .copy { min-height: 44px; } }
+/* Phones cannot install a DMG: offer to send the link to the Mac */
+.btn.share { display: none; }
+@media (max-width: 640px) { .btn.dl { display: none; } .btn.share { display: inline-flex; } .step .share { justify-self: start; margin-top: 8px; } }
 .copy:hover { background: var(--bg-alt); }
 .copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .after { text-align: center; margin: 28px 0 0; }
@@ -157,8 +159,9 @@ code { font: 14.5px/1.4 ui-monospace, "SF Mono", Menlo, monospace; background: v
 
 /* Final CTA */
 .final { text-align: center; padding: 96px 0; }
-.final h2 { font-size: clamp(30px, 5vw, 46px); letter-spacing: -0.02em; margin: 0 0 12px; }
+.final h2 { line-height: 1.1; font-size: clamp(30px, 5vw, 46px); letter-spacing: -0.02em; margin: 0 0 12px; }
 .final p { color: var(--muted); font-size: 19px; margin: 0 0 26px; }
+.final .final-note { font-size: 14px; margin: 14px 0 0; }
 .final .support-lead { font-size: 15px; margin: 40px 0 14px; }
 .support { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .support img { height: 40px; width: auto; display: block; }
@@ -187,13 +190,12 @@ footer a { color: var(--muted); margin-right: 16px; }
 .doc .updated { color: var(--muted); font-size: 15px; }
 .doc li { margin: 4px 0; }
 .doc p, .doc li { max-width: 36em; }
+.doc .table { overflow-x: auto; margin: 12px 0; }
+.doc table { border-collapse: collapse; font-size: 15px; }
+.doc th, .doc td { text-align: start; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); }
+.doc td code { font-size: 13px; }
 
 
-/* "Powered by" card */
-.powered { max-width: 820px; margin: 72px auto 0; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 34px 28px; }
-.powered .g { width: 64px; height: 48px; margin: 0 auto; }
-.powered h2 { font-size: 24px; margin: 10px 0 8px; }
-.powered p { color: var(--muted); margin: 0 auto; max-width: 600px; }
 
 /* Bento */
 .bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 32px; }

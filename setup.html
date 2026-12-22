@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google setup — DreaMail</title>
+  <meta name="description" content="The one-time Google setup that connects DreaMail, a native Gmail client for macOS, to your Gmail: about five minutes.">
+  <link rel="canonical" href="https://dreamail.app/setup.html">
+  <meta property="og:title" content="Google setup — DreaMail">
+  <meta property="og:description" content="The one-time Google setup that connects DreaMail, a native Gmail client for macOS, to your Gmail: about five minutes.">
+  <meta property="og:url" content="https://dreamail.app/setup.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DreaMail">
+  <meta property="og:image" content="https://dreamail.app/assets/hero-light.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/style.css?v=35">
+</head>
+<body>
+  <header class="nav scrolled">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/icon.png" alt="">DreaMail</a>
+      <nav class="links"><a href="./">Home</a><a class="gh" href="https://github.com/dreamail-app/dreamail"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a><a class="btn primary" href="./#get">Get DreaMail</a></nav>
+    </div>
+  </header>
+  <div class="wrap">
+
+    <main class="doc">
+      <h1>Google setup</h1>
+      <p class="updated">Once, about five minutes</p>
+
+      <p>DreaMail connects to Gmail with your own free Google OAuth client. Your mail goes only between your Mac and Google; nobody else, including the DreaMail project, is in between. The welcome screen in DreaMail walks you through these steps, with links to each page.</p>
+      <p>In short: create a Google Cloud project, enable the Gmail API, make a Desktop OAuth client, and give its JSON file to DreaMail.</p>
+
+      <h2>Steps</h2>
+      <ol>
+        <li>In the <a href="https://console.cloud.google.com/">Google Cloud console</a>, create a project (for example "DreaMail").</li>
+        <li><b>APIs &amp; Services → Library</b>: find <b>Gmail API</b> and click <b>Enable</b>.</li>
+        <li><b>APIs &amp; Services → OAuth consent screen</b>:
+          <ul>
+            <li>User type <b>External</b>. Fill in the app name and your email address.</li>
+            <li>Under <b>Audience → Test users</b>, add every Google account you want to connect.</li>
+            <li>Google ends sign-ins after 7 days while the app is in <b>Testing</b>. For daily use, set <b>Publishing status → In production</b> if your account or Workspace policy allows it. Otherwise, sign in again every week.</li>
+          </ul>
+        </li>
+        <li><b>APIs &amp; Services → Credentials → Create credentials → OAuth client ID</b>, application type <b>Desktop app</b>. Download the JSON file, or copy the Client ID and Client secret.</li>
+        <li>In DreaMail, drop the JSON file on the welcome screen or paste both values (later: <b>Settings → Google API</b>).</li>
+        <li>Click <b>Add Google Account…</b>. Your browser opens; sign in and allow access. Repeat for each account.</li>
+      </ol>
+
+      <h2>"Google hasn't verified this app"</h2>
+      <p>Google shows this during sign-in. It is expected for your own client: click <b>Advanced</b>, then <b>Continue</b>. DreaMail never sees your password.</p>
+
+      <h2>Optional: Calendar, Contacts, Chat, Drive and OpenPGP</h2>
+      <p>Each is connected per account in <b>Settings → Accounts</b>, with its own consent. In the same Google Cloud project, enable its API under <b>APIs &amp; Services → Library</b>, and add its scopes under <b>OAuth consent screen → Data access → Add or remove scopes</b>.</p>
+      <div class="table">
+      <table>
+        <thead><tr><th>Feature</th><th>Enable</th><th>Scopes</th></tr></thead>
+        <tbody>
+          <tr><td>Google Calendar</td><td>Google Calendar API</td><td><code>calendar.events</code>, <code>calendar.events.freebusy</code>, <code>calendar.calendarlist.readonly</code></td></tr>
+          <tr><td>Google Contacts</td><td>People API</td><td><code>contacts</code>, <code>contacts.other.readonly</code></td></tr>
+          <tr><td>Google Chat</td><td>Google Chat API</td><td><code>chat.spaces.readonly</code>, <code>chat.messages.readonly</code>, <code>chat.messages.create</code>, <code>chat.messages</code>, <code>chat.messages.reactions</code>, <code>chat.memberships.readonly</code>, <code>chat.users.readstate</code></td></tr>
+          <tr><td>Google Drive</td><td>Google Drive API</td><td><code>drive</code></td></tr>
+          <tr><td>OpenPGP sending</td><td>(nothing)</td><td><code>https://mail.google.com/</code></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>All scopes except the last start with <code>https://www.googleapis.com/auth/</code>.</p>
+      <ul>
+        <li><b>Google Chat</b> works with personal Gmail accounts (<code>@gmail.com</code>), not Workspace accounts. Sending messages and marking them read also needs the <b>Google Chat API → Configuration</b> page filled in (app name, avatar URL, description).</li>
+        <li><b>Google Drive</b>: DreaMail asks for this permission the first time you use Drive from an account, not in Settings. <code>drive</code> is a restricted scope; with your own OAuth client it needs no Google verification.</li>
+        <li><b>OpenPGP</b>: DreaMail asks for this permission only for an account that sends signed or encrypted mail (at the first such send, or from <b>Settings → OpenPGP keys</b>).</li>
+      </ul>
+
+      <h2>Stuck?</h2>
+      <p><a href="https://github.com/dreamail-app/dreamail/issues/new/choose">Open an issue</a> on GitHub.</p>
+    </main>
+
+    <footer>
+      <a href="./">DreaMail</a> · open source under the MIT licence · not affiliated with Google.
+    </footer>
+  </div>
+</body>
+</html>

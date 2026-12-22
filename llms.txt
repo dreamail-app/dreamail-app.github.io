@@ -15,5 +15,6 @@
 - [Website](https://dreamail.app/)
 - [Source code and README](https://github.com/dreamail-app/dreamail)
 - [Releases](https://github.com/dreamail-app/dreamail/releases)
+- [Google setup](https://dreamail.app/setup.html)
 - [Privacy policy](https://dreamail.app/privacy.html)
 - [Terms](https://dreamail.app/terms.html)
