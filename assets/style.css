@@ -202,7 +202,7 @@ footer a { color: var(--muted); margin-right: 16px; }
 .tile h3 { margin: 0 0 6px; font-size: 22px; letter-spacing: -0.01em; }
 .tile p { margin: 0 0 18px; color: var(--muted); font-size: 15.5px; max-width: 56ch; }
 /* Same box for the three panel shots, so their tops line up */
-.w2 .pic img { aspect-ratio: 732 / 1042; object-fit: cover; object-position: top; }
+.w2 .pic img { aspect-ratio: 715 / 995; object-fit: cover; object-position: top; }
 .tile .pic { margin-top: auto; border-radius: 12px 12px 0 0; border: 1px solid var(--line); border-bottom: 0; overflow: hidden; background: #fff; }
 /* Text-only tiles: a rule above, no box */
 .tile.pad { padding: 18px 0 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; }
