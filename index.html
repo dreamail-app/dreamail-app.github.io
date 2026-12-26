@@ -19,7 +19,7 @@
   <link rel="canonical" href="https://dreamail.app/">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=38">
+  <link rel="stylesheet" href="assets/style.css?v=39">
   <script type="application/ld+json">
 [
  {
@@ -316,7 +316,7 @@
         </div>
         <div class="steps">
           <!-- shortcut: version, size, date, download, release notes and checksum links are per release; update them with each release -->
-          <div class="step"><h3>Download</h3><p>Download the installer and drag DreaMail into Applications.</p><button type="button" class="btn primary share">Send to your Mac</button><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><p class="meta">Version 0.14.0 · 21 MB · 21 December 2026<br><a href="https://github.com/dreamail-app/dreamail/releases/tag/v0.14.0">Release notes</a> · <a href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/SHA256SUMS">SHA-256 checksums</a></p><p class="brew">With Homebrew:</p><div class="cmd"><code id="brew">brew install --cask dreamail-app/<wbr>tap/<wbr>dreamail</code><button type="button" class="copy" data-copy="brew" aria-live="polite">Copy</button></div></div>
+          <div class="step"><h3>Download</h3><p>Download the installer and drag DreaMail into Applications.</p><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.3/DreaMail-0.14.3.dmg">Download DreaMail</a><p class="meta">Version 0.14.3 · 22 MB · 26 December 2026<br><a href="https://github.com/dreamail-app/dreamail/releases/tag/v0.14.3">Release notes</a> · <a href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.3/SHA256SUMS">SHA-256 checksums</a></p><p class="brew">With Homebrew:</p><div class="cmd"><code id="brew">brew install --cask dreamail-app/<wbr>tap/<wbr>dreamail</code><button type="button" class="copy" data-copy="brew" aria-live="polite">Copy</button></div></div>
           <div class="step"><h3>Open it</h3><p>The first time, macOS says it cannot verify the app (it is signed, not yet notarized by Apple): click Done, then <b>System Settings → Privacy &amp; Security → Open Anyway</b>. Only once.</p></div>
           <div class="step"><h3>Try it, then connect Gmail</h3><p>Choose <b>Try demo inbox</b>, no account needed.</p><p>For your mail, create your own free Google client with the <a href="setup.html">one-time setup</a>, about five minutes. Google will say the app is not verified: that is expected, choose <b>Advanced → Continue</b>.</p></div>
         </div>
@@ -349,7 +349,7 @@
       <div class="wrap reveal">
         <h2>Gmail, at home on your Mac.</h2>
         <p>Download it and try it on the demo mailbox, no Google account needed. <a href="#get">The three steps</a>.</p>
-        <div class="btns"><button type="button" class="btn primary share">Send to your Mac</button><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.0/DreaMail-0.14.0.dmg">Download DreaMail</a><a class="btn" href="https://github.com/dreamail-app/dreamail">View on GitHub</a></div>
+        <div class="btns"><a class="btn primary dl" href="https://github.com/dreamail-app/dreamail/releases/download/v0.14.3/DreaMail-0.14.3.dmg">Download DreaMail</a><a class="btn" href="https://github.com/dreamail-app/dreamail">View on GitHub</a></div>
         <p class="support-lead">Free and open source. Like it? Support it:</p>
         <div class="support">
           <a href="https://github.com/sponsors/bateman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/support-github-dark.png"><img src="assets/support-github-light.png" alt="Sponsor on GitHub" height="40"></picture></a>
@@ -381,13 +381,6 @@
           };
           if (!navigator.clipboard) return select();
           navigator.clipboard.writeText(code.textContent).then(function () { done('Copied'); }, select);
-        });
-      });
-      document.querySelectorAll('.share').forEach(function (b) {
-        b.addEventListener('click', function () {
-          var url = location.origin + location.pathname + '#get';
-          if (navigator.share) { navigator.share({ title: 'DreaMail for macOS', url: url }).catch(function () {}); return; }
-          location.href = 'mailto:?subject=' + encodeURIComponent('DreaMail for macOS') + '&body=' + encodeURIComponent(url);
         });
       });
       var cmp = document.getElementById('compare');

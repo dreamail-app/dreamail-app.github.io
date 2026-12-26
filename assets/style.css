@@ -140,9 +140,6 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .cmd code { flex: 1; min-width: 0; padding: 6px 8px; }
 .copy { font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; min-height: 32px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
 @media (max-width: 640px) { .copy { min-height: 44px; } }
-/* Phones cannot install a DMG: offer to send the link to the Mac */
-.btn.share { display: none; }
-@media (max-width: 640px) { .btn.dl { display: none; } .btn.share { display: inline-flex; } .step .share { justify-self: start; margin-top: 8px; } }
 .copy:hover { background: var(--bg-alt); }
 .copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .after { text-align: center; margin: 28px 0 0; }
